@@ -1,0 +1,28 @@
+import { copyByLocale } from '../i18n/copy';
+export const SALON_DYE_COPY = copyByLocale([
+  'colour', 'natural', 'rose', 'auburn', 'violet', 'teal', 'silver',
+  'cancelled', 'earn', 'free', 'back',
+], {
+  en: ['Preview a colour', 'Original colour', 'Rose', 'Auburn', 'Violet', 'Teal', 'Silver',
+    'Preview cancelled. Your saved look is back.', 'Earn coins by tutoring', 'Free', 'Return to the Hair Salon'],
+  'zh-CN': ['预览发色', '原本发色', '玫瑰粉', '赤褐色', '紫罗兰色', '蓝绿色', '银色',
+    '已取消预览，恢复已保存的造型。', '通过同伴辅导赚取金币', '免费', '返回美发沙龙'],
+  'zh-TW': ['預覽髮色', '原本髮色', '玫瑰粉', '赤褐色', '紫羅蘭色', '藍綠色', '銀色',
+    '已取消預覽，恢復已儲存的造型。', '透過同儕輔導賺取金幣', '免費', '返回美髮沙龍'],
+  ja: ['髪色を試す', '元の髪色', 'ローズ', '赤みのある茶色', 'すみれ色', '青緑', '銀色',
+    '試着を取り消し、保存したスタイルに戻しました。', '勉強を教えてコインを稼ぐ', '無料', 'ヘアサロンへ戻る'],
+  ko: ['머리색 미리 보기', '원래 머리색', '장밋빛', '적갈색', '보라색', '청록색', '은색',
+    '미리 보기를 취소하고 저장한 모습으로 돌아왔어요.', '또래 학습을 도와 코인 받기', '무료', '미용실로 돌아가기'],
+  ar: ['جرّب لونًا للشعر', 'اللون الأصلي', 'وردي', 'كستنائي محمرّ', 'بنفسجي', 'أخضر مزرقّ', 'فضي',
+    'أُلغيت المعاينة وعادت إطلالتك المحفوظة.', 'اكسب قطعًا نقدية بتدريس زملائك', 'مجانًا', 'العودة إلى صالون الشعر'],
+  hi: ['बालों का रंग आज़माएँ', 'मूल रंग', 'गुलाबी', 'लाल-भूरा', 'बैंगनी', 'नीला-हरा', 'चाँदी जैसा',
+    'झलक रद्द हुई। सहेजा हुआ रूप वापस आ गया।', 'साथियों को पढ़ाकर सिक्के कमाएँ', 'मुफ़्त', 'सैलून लौटें'],
+  fr: ['Essayer une couleur', 'Couleur d’origine', 'Rose', 'Auburn', 'Violet', 'Bleu canard', 'Argenté',
+    'Essai annulé. Ton apparence enregistrée a été rétablie.', 'Gagner des pièces en donnant du tutorat', 'Gratuit', 'Retourner au salon de coiffure'],
+  de: ['Eine Farbe ausprobieren', 'Ursprüngliche Haarfarbe', 'Rosa', 'Rotbraun', 'Violett', 'Petrol', 'Silber',
+    'Vorschau beendet. Dein gespeicherter Look ist wieder da.', 'Mit Nachhilfe Münzen verdienen', 'Kostenlos', 'Zurück zum Friseursalon'],
+  es: ['Probar un color', 'Color original', 'Rosa', 'Castaño rojizo', 'Violeta', 'Verde azulado', 'Plateado',
+    'Prueba cancelada. Se restauró tu aspecto guardado.', 'Ganar monedas dando tutorías', 'Gratis', 'Volver a la peluquería'],
+  'pt-BR': ['Experimentar uma cor', 'Cor original', 'Rosa', 'Castanho avermelhado', 'Violeta', 'Verde-azulado', 'Prateado',
+    'Prévia cancelada. Seu visual salvo foi restaurado.', 'Ganhar moedas dando monitoria', 'Grátis', 'Voltar ao salão de beleza'],
+});

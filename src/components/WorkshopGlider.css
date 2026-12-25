@@ -1,0 +1,16 @@
+.workshop-glider__options { display: grid; gap: .55rem; }
+.workshop-glider__options fieldset { min-inline-size: 0; border: 0; padding: 0; }
+.workshop-glider__options legend { font-weight: 750; margin-block-end: .4rem; }
+.workshop-glider__wings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
+.workshop-glider__wings .btn { display: grid; justify-items: center; gap: .15rem; padding: .3rem; }
+.workshop-glider__wings img { display: block; width: 100%; height: 2.7rem; object-fit: contain; }
+.workshop-glider__options .btn[aria-pressed="true"] {
+  background: #dceadd;
+  box-shadow: inset 0 0 0 1px #56775b;
+}
+.workshop-glider__flight {
+  display: block;
+  width: 100%;
+  border-radius: .5rem;
+  scroll-margin-block: .6rem;
+}

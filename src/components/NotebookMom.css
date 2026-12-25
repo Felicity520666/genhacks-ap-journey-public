@@ -1,0 +1,7 @@
+/* Bedroom beats share a fixed lower-body layer and canvas. Only the authored
+   upper-body pose changes, without CSS skew, scale, or opacity flashes. */
+.bedroom-mom__pose { visibility: hidden; }
+.bedroom-mom[data-pose="smile"] .bedroom-mom__pose--smile,
+.bedroom-mom[data-pose="reach"] .bedroom-mom__pose--reach,
+.bedroom-mom[data-pose="explain"] .bedroom-mom__pose--explain { visibility: visible; }
+.bedroom-mom__sprite { overflow: visible; }

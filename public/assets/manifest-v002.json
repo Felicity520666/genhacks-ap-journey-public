@@ -1,0 +1,71 @@
+{
+  "packId": "genhacks-ap-journey-art-correction-v002",
+  "extends": "genhacks-ap-journey-visuals-v001",
+  "styleVersion": "modern-luminous-vn-1.1",
+  "defaultLocale": "en",
+  "supportedLocales": ["en", "zh-CN", "es", "fr", "de", "hi", "ar", "ko", "zh-TW", "ja"],
+  "stage": {
+    "designWidth": 1600,
+    "designHeight": 900,
+    "leftSlot": { "faces": "right", "cssLeft": "4%", "anchor": { "x": 0.5, "y": 1.0 } },
+    "rightSlot": { "faces": "left", "cssRight": "4%", "anchor": { "x": 0.5, "y": 1.0 } },
+    "rule": "Choose a generated directional asset. Never use CSS scaleX(-1) to mirror a character."
+  },
+  "characters": {
+    "mother01": {
+      "stageSlot": "left",
+      "direction": "face-right",
+      "recommendedStageHeight": "86%",
+      "states": {
+        "speaking": "/assets/characters/npc/char_mother_01_face-right_speaking_v002.webp",
+        "concerned": "/assets/characters/npc/char_mother_01_face-right_concerned_v002.webp",
+        "encouraging": "/assets/characters/npc/char_mother_01_face-right_encouraging_v002.webp"
+      }
+    },
+    "childF01": {
+      "stageSlot": "right",
+      "direction": "face-left",
+      "recommendedStageHeight": "78%",
+      "states": {
+        "listening": "/assets/characters/child/f01/char_child_f01_face-left_listening_v002.webp",
+        "confused": "/assets/characters/child/f01/char_child_f01_face-left_confused_v002.webp",
+        "happy-speaking": "/assets/characters/child/f01/char_child_f01_face-left_happy-speaking_v002.webp"
+      }
+    },
+    "childM01": {
+      "stageSlot": "right",
+      "direction": "face-left",
+      "recommendedStageHeight": "78%",
+      "states": {
+        "listening": "/assets/characters/child/m01/char_child_m01_face-left_listening_v002.webp",
+        "confused": "/assets/characters/child/m01/char_child_m01_face-left_confused_v002.webp",
+        "happy-speaking": "/assets/characters/child/m01/char_child_m01_face-left_happy-speaking_v002.webp"
+      }
+    }
+  },
+  "ui": {
+    "dialoguePanel": { "src": "/assets/ui/dialogue_panel_v002.webp", "width": 1600, "height": 320, "alpha": true },
+    "nameplate": { "src": "/assets/ui/nameplate_v002.webp", "width": 512, "height": 128, "alpha": true },
+    "choiceButton": { "src": "/assets/ui/choice_button_v002.webp", "width": 960, "height": 112, "alpha": true }
+  },
+  "icons": {
+    "home": "/assets/icons/icon_home_v002.webp",
+    "story": "/assets/icons/icon_story_v002.webp",
+    "study": "/assets/icons/icon_study_v002.webp",
+    "review": "/assets/icons/icon_review_v002.webp",
+    "backpack": "/assets/icons/icon_backpack_v002.webp",
+    "wardrobe": "/assets/icons/icon_wardrobe_v002.webp",
+    "schools": "/assets/icons/icon_schools_v002.webp",
+    "settings": "/assets/icons/icon_settings_v002.webp",
+    "language": "/assets/icons/icon_language_v002.webp",
+    "save": "/assets/icons/icon_save_v002.webp"
+  },
+  "schools": {
+    "sunmeadow": "/assets/schools/crest_sunmeadow_v002.webp",
+    "greenfield": "/assets/schools/crest_greenfield_v002.webp",
+    "redbridge": "/assets/schools/crest_redbridge_v002.webp",
+    "asterwave": "/assets/schools/crest_asterwave_v002.webp",
+    "meridian": "/assets/schools/crest_meridian_v002.webp"
+  },
+  "localizationRule": "Artwork contains no words. Render all names, dialogue, labels, and AP Calculus notation as localized HTML text."
+}

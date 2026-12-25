@@ -1,0 +1,4 @@
+character_id,pose_key,master_filename,runtime_filename
+leila,listening,npc_leila_casual_listening_v001.png,char_npc_leila_casual_face-right_listening_v001.webp
+leila,explaining,npc_leila_casual_explaining_v001.png,char_npc_leila_casual_face-right_explaining_v001.webp
+leila,thinking,npc_leila_casual_thinking_v001.png,char_npc_leila_casual_face-right_thinking_v001.webp

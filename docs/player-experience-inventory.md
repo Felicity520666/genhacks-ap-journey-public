@@ -1,0 +1,17 @@
+# AP Journey player experience inventory
+
+| Where | Player-facing entry and controls | Behavior and availability |
+| --- | --- | --- |
+| Title | New Game, Continue, AP Study Hub, Game Rules, Settings, Reset Save, language selector | New Game opens character creation. Continue opens Home when a save exists. Reset Save has a confirmation. Study is available before character creation. |
+| Character creation and childhood | Name, Gender, Appearance, Begin the Journey, dialogue arrows, choice buttons | A name and appearance start the childhood story. Arrows move through dialogue or revisit earlier lines. Study and park choices affect Knowledge, Social, Mina's relationship, or later callbacks. |
+| Home | Continue Story, Study Topics, Review, Wardrobe, Future Schools, Explore Campus, Take a break | Continue Story resolves the current chapter. Campus activities, school tours and prom invitation replay depend on progress. Backpack is disabled. |
+| Study | AP Study Hub, AP Calculus AB Roadmap, Practice, Submit and lock, Next, Finish unit | Eight unit entries reuse the AP practice session. Unit feedback appears after submission. Active responses and completed review are stored in the browser separately from the story. |
+| Study and Review | Rate Detective, Limits Lab, Second Attempt, How Much Water Is in the Tank?, 10-question Mixed Checkpoint, Start checkpoint, Open League rooms, local duel | Guided activities provide feedback and retries. The checkpoint permits skipping and delays feedback until Finish. Local duel is same-device. Private online Duel and Relay require the room server. Review can reopen the latest completed AP set. |
+| Study resources | Study Desk, exam planner, Resource Room, Video Lessons, School Guardians | Plan daily study and exam dates, browse resources and videos, and use school-specific hints and practice after enrollment. External lessons open at their source. |
+| School story | Future Schools, entrance preparation, assessment, results, school offers, Orientation, First School Week | School browsing is separate from placement. Story preparation leads to the assessment, offers and school choice. Enrollment opens school-specific orientation, the tour and uniform progression. |
+| Campus | Explore Campus, room map, Back to campus | The map opens accessible rooms and activities such as cafeteria, library, sports, workshop, arts, garden and residence. Room activities and available services vary with progress and location. |
+| Competition and ending | Derivative League qualifier and rematch, Showcase, Showcase Day, Wardrobe, Prom Night, mock final | Story checkpoints unlock these events in sequence. Qualifier results award League points and style tokens. The mock final reports individual answers and school standings, then offers a reflection. |
+| Afterword | Epilogue: See what happened later, Next, Back, Return to the ending | The completed final-exam screen opens the optional later-life memories and future montage. The ending can reopen it. |
+| Settings | Language, Audio, Master volume, Music, Sound effects, Export Save, Import Save, cloud practice controls | Settings changes language and volume and supports local story save transfer. The in-game speaker control toggles mute and expands volume controls. Optional cloud practice controls are configured separately. |
+
+The guide reuses localized labels from these screens. Translate and review each new beat, branch, question, hint, result, or UI label in all shipped locales and require `npm run check:i18n` before a story handoff.

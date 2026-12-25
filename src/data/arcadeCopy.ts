@@ -1,0 +1,15 @@
+import { copyByLocale } from '../i18n/copy';
+
+export const ARCADE_COPY = copyByLocale(['runner','flight','sparrow','gull','butterfly','lounge','score','ready','retry','runnerGuide','flightGuide','over','action','reward','music'], {
+  en: ['Rooftop Dash','Lantern Wings','Sparrow','Seagull','Butterfly','Back to the lounge','Score','Start','Try again','Press Space or tap to jump over rooftop obstacles.','Press Space or tap to rise. Fly through the lantern gaps.','Round over','Jump / fly','{coins} coins earned', 'Music'],
+  'zh-CN': ['屋顶跑酷','灯笼飞行','麻雀','海鸥','蝴蝶','返回休息室','积分','开始','再试一次','按空格或轻点，跳过屋顶障碍。','按空格或轻点上升，从上下灯笼之间飞过去。','本局结束','跳跃／拍翅','赚到 {coins} 枚金币', '音乐'],
+  'zh-TW': ['屋頂跑酷','燈籠飛行','麻雀','海鷗','蝴蝶','返回休息室','分數','開始','再試一次','按空白鍵或輕點以跳過障礙。','按空白鍵或輕點上升，從上下燈籠之間飛過。','本局結束','跳躍／拍翅','賺到 {coins} 枚金幣', '音樂'],
+  ja: ['屋上ダッシュ','ランタン飛行','スズメ','カモメ','チョウ','ラウンジに戻る','スコア','開始','もう一度','スペースキーかタップで障害物を飛び越えよう。','スペースキーかタップで上昇し、ランタンの間を通り抜けよう。','ラウンド終了','ジャンプ／飛ぶ','{coins}枚のコインを獲得', '音楽'],
+  ko: ['옥상 달리기','등불 비행','참새','갈매기','나비','휴게실로 돌아가기','점수','시작','다시 시도','스페이스바를 누르거나 화면을 터치해 장애물을 뛰어넘어요.','스페이스바를 누르거나 화면을 터치해 올라가고 등불 사이로 날아요.','라운드 종료','점프 / 날기','코인 {coins}개 획득', '음악'],
+  ar: ['سباق الأسطح','رحلة الفوانيس','عصفور','نورس','فراشة','العودة إلى الصالة','النقاط','ابدأ','حاول مجددًا','اضغط المسافة أو انقر للقفز فوق العوائق.','اضغط المسافة أو انقر للارتفاع والمرور بين الفوانيس.','انتهت الجولة','اقفز أو طر','ربحت {coins} عملات', 'الموسيقى'],
+  hi: ['छतों की दौड़','लालटेन उड़ान','गौरैया','समुद्री पक्षी','तितली','विश्राम कक्ष लौटो','अंक','शुरू करो','फिर कोशिश करो','बाधा पार करने के लिए स्पेस दबाओ या स्क्रीन छुओ।','ऊपर उठने के लिए स्पेस दबाओ या स्क्रीन छुओ और लालटेन के बीच से उड़ो।','दौर खत्म','कूदो या उड़ो','{coins} सिक्के कमाए', 'संगीत'],
+  fr: ['Course sur les toits','Vol aux lanternes','Moineau','Mouette','Papillon','Retour au salon','Score','Commencer','Réessayer','Appuie sur Espace ou touche l’écran pour sauter les obstacles.','Appuie sur Espace ou touche l’écran pour monter et passer entre les lanternes.','Partie terminée','Sauter ou voler','{coins} pièces gagnées', 'Musique'],
+  de: ['Dachlauf','Laternenflug','Spatz','Möwe','Schmetterling','Zurück zur Lounge','Punkte','Start','Noch einmal','Drücke die Leertaste oder tippe, um über Hindernisse zu springen.','Drücke die Leertaste oder tippe, um aufzusteigen und durch die Lücken zu fliegen.','Runde vorbei','Springen oder fliegen','{coins} Münzen verdient', 'Musik'],
+  es: ['Carrera por los tejados','Vuelo entre faroles','Gorrión','Gaviota','Mariposa','Volver a la sala','Puntos','Empezar','Volver a intentar','Pulsa Espacio o toca para saltar obstáculos.','Pulsa Espacio o toca para subir y pasar entre los faroles.','Fin de la ronda','Saltar o volar','Ganaste {coins} monedas', 'Música'],
+  'pt-BR': ['Corrida nos telhados','Voo das lanternas','Pardal','Gaivota','Borboleta','Voltar à sala','Pontos','Começar','Tentar de novo','Pressione Espaço ou toque para pular obstáculos.','Pressione Espaço ou toque para subir e passar entre as lanternas.','Fim da rodada','Pular ou voar','{coins} moedas ganhas', 'Música'],
+});

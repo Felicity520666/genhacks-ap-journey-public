@@ -1,0 +1,5 @@
+stable_appearance_id,variant,pose,facing,master_file,runtime_file,outfit_summary
+childF01,prom-modern,listening,right,masters/char_teen_f01_prom_modern_face-right_listening_v001.png,runtime_candidates/char_teen_f01_prom_modern_face-right_listening_v001.webp,"Midnight-navy jumpsuit; lavender waist detail; navy low heels"
+childF02,prom-modern,listening,right,masters/char_teen_f02_prom_modern_face-right_listening_v001.png,runtime_candidates/char_teen_f02_prom_modern_face-right_listening_v001.webp,"Deep-emerald jumpsuit; warm-gold waist detail; gold flats"
+childM01,prom-modern,listening,right,masters/char_teen_m01_prom_modern_face-right_listening_v001.png,runtime_candidates/char_teen_m01_prom_modern_face-right_listening_v001.webp,"Forest-green jacket; cream shirt; muted-gold accent; navy trousers"
+childM02,prom-modern,listening,left,masters/char_teen_m02_prom_modern_face-left_listening_v001.png,runtime_candidates/char_teen_m02_prom_modern_face-left_listening_v001.webp,"Navy jacket; pale-blue shirt; rust accent; charcoal trousers"

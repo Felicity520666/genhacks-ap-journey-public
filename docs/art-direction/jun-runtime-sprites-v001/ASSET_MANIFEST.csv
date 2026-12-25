@@ -1,0 +1,4 @@
+character_id,pose_key,master_filename,runtime_filename
+jun-park,compare-notes,npc_jun_park_casual_compare-notes_v001.png,char_npc_jun_park_casual_face-left_compare-notes_v001.webp
+jun-park,calculator-explain,npc_jun_park_casual_calculator-explain_v001.png,char_npc_jun_park_casual_face-left_calculator-explain_v001.webp
+jun-park,high-five,npc_jun_park_casual_high-five_v001.png,char_npc_jun_park_casual_face-left_high-five_v001.webp

@@ -1,0 +1,2972 @@
+{
+  "version": 5,
+  "assets": [
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/campus-hoodie-original.webp",
+      "sha256": "38c673cd51799abdba8fed563e45cd65134c2c5c31d8a566ddb0971696d5d2d9",
+      "bytes": 266780,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/gold-track-kit-original.webp",
+      "sha256": "1692ea89bafcb2cb0d2955b4caaa5329b258c7f18538ff15a4332941d70b7ad9",
+      "bytes": 282978,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/violet-basketball-kit-original.webp",
+      "sha256": "3ec4fb9383909dbb26755969d0dc8614841b8bd8f8fce8a6092dd87327b55138",
+      "bytes": 249912,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/qinghe-hoodie-original.webp",
+      "sha256": "c846a27a8c128c09238fcf0220b32abb2dbf353fe177e14780b3b76a51bd939b",
+      "bytes": 277242,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/maplewood-hoodie-original.webp",
+      "sha256": "7b992b1374aee5f521043f6d4dfa8c9d42a7efda06976177c1da4e1b0c83a60d",
+      "bytes": 272302,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/dawnbridge-hoodie-original.webp",
+      "sha256": "644aec75a6ff9eab819a5a76a8088901e787a5e922e701846c58fc9fd3b24a0b",
+      "bytes": 278034,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/asterwave-hoodie-original.webp",
+      "sha256": "42b2456a47df99078a3f84762ebc9b173ee588286c82f5d54d75cfb5cc8de41a",
+      "bytes": 272504,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/meridian-hoodie-original.webp",
+      "sha256": "a1fb9a6e4ddefe68e3941d82ad63af1de8e98a2f0ec7909e702d5014b8a62bfb",
+      "bytes": 279826,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/qinghe-team-kit-original.webp",
+      "sha256": "e4cad711b9e1eb38ac6829c4cf0c8a52506827b6937e515b8ba81a4b984ba941",
+      "bytes": 258160,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/maplewood-team-kit-original.webp",
+      "sha256": "a7037d44a32e4830031c45d17c104a8b355bbe1272e5c7f2d375637a82821882",
+      "bytes": 255790,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/dawnbridge-team-kit-original.webp",
+      "sha256": "18dbf9d5a0058a5c545612ac07f4c9cea7312fecc150276a7ccee20c60bcd1aa",
+      "bytes": 261854,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/asterwave-team-kit-original.webp",
+      "sha256": "ba47060a6049225eecb8c4c940f177496ea239d9ce8be5ad4622579699c63dc8",
+      "bytes": 255936,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/meridian-team-kit-original.webp",
+      "sha256": "cd2587afe5561d15a7a42fc21620d96a6dd2090a48ca9800ed02e7337f3d753c",
+      "bytes": 253900,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/cream-cardigan-lilac-skirt-tailored.webp",
+      "sha256": "5ca43cedbadc0bfa4273bc72b0fc3d04d982acbeb7ffa5469303580ef92d0904",
+      "bytes": 280532,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/sage-hoodie-jeans-tailored.webp",
+      "sha256": "31ea50bdb4ad97312a16343e1c50366fdd4eec417ae90070dfe40e4c3802a9e6",
+      "bytes": 289384,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/orange-varsity-chinos-tailored.webp",
+      "sha256": "2fd11d4129b18638c1aea60161267d2dc7acc14d29434551b4bdacd2ed94aeb0",
+      "bytes": 288444,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/navy-overshirt-trousers-tailored.webp",
+      "sha256": "269b29ecfab391b85402a51ed3f8c6aa681975b5981e070647115c6c0141cbea",
+      "bytes": 274500,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/cream-cardigan-lilac-skirt-styled.webp",
+      "sha256": "8c75cc606861986b5fe2736159951eea7f6cba0d9ebb136a7c4f3754ff7b7de1",
+      "bytes": 293562,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/sage-hoodie-jeans-styled.webp",
+      "sha256": "30f3bb348c2fba9ed760f2a1a389a4a302e18fdcea3ca3238b23da45c03fad38",
+      "bytes": 302986,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/orange-varsity-chinos-styled.webp",
+      "sha256": "e47da50756ada9b48b45a0b0d37c72a033afc4cff8ecd27652a7e9710e360428",
+      "bytes": 302268,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/navy-overshirt-trousers-styled.webp",
+      "sha256": "18c114b4761aed4ece3e7b8df59a09d27c54587f78697dcaafbdc0732cc651a7",
+      "bytes": 283920,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/sage-hoodie-jeans-extensions.webp",
+      "sha256": "b8c312bda687a11918c24771d812810d632946840c934f962033d1d0cba2f9fd",
+      "bytes": 303694,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/orange-varsity-chinos-extensions.webp",
+      "sha256": "7b79c22fdd56e34250219bae9834b7fbb97e055a833120b164f03e8e72901f38",
+      "bytes": 301358,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f01/navy-overshirt-trousers-extensions.webp",
+      "sha256": "4aecf3c36b675451aff9de74455c77f6cb5b79e1f90b121f186bf068648a1b98",
+      "bytes": 287632,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/campus-hoodie-original.webp",
+      "sha256": "9d993cd266007ab7961a1c1a811d9f01bc449794d5e9131f7bbd9fea682fa186",
+      "bytes": 296136,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/gold-track-kit-original.webp",
+      "sha256": "12573e89dd1f0362c43771e6802e3ee0d565a5203514dc86f48a012ff2236754",
+      "bytes": 316120,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/violet-basketball-kit-original.webp",
+      "sha256": "7907f0e15c403a505736d18bfa7edb4dcf2d24ba127f3c6e19b356bd57054e55",
+      "bytes": 275748,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/qinghe-hoodie-original.webp",
+      "sha256": "e23e6212e0a5531fe6efca8db4498d9e125c20a9a90ae40c2b3b856ac7a9b8d0",
+      "bytes": 282672,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/maplewood-hoodie-original.webp",
+      "sha256": "f07f805346845d492342e7a9a579299ab2b43f784ca9df1babe7daa383c9c8f3",
+      "bytes": 280182,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/dawnbridge-hoodie-original.webp",
+      "sha256": "970c166beeedccad0de33d9a6e523a9bea6708123585905976358910098cb1fd",
+      "bytes": 280642,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/asterwave-hoodie-original.webp",
+      "sha256": "9420a9f20d5541211b1bea06c7057696cddd10db6237b010660bcc294d463ef5",
+      "bytes": 276782,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/meridian-hoodie-original.webp",
+      "sha256": "8436f292aee4b2d6ce54ae838fbb6de41854cdf6efab8d97e873d0eda2665d58",
+      "bytes": 280520,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/qinghe-team-kit-original.webp",
+      "sha256": "a7f67f3d08d83dd3d958dc00031b38a696eea35087aa2f78a1d407d348bdcd1d",
+      "bytes": 275218,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/maplewood-team-kit-original.webp",
+      "sha256": "423e875d2eeffd11716df9d7ce928cf412b689006cf5e4cd5b98cd01eed5d5f3",
+      "bytes": 268176,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/dawnbridge-team-kit-original.webp",
+      "sha256": "4233edebbcc2f4bfb52dc87f4fe29e3823cc1f52f9da839e7dd9b541822a1b84",
+      "bytes": 271996,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/asterwave-team-kit-original.webp",
+      "sha256": "063df60b511b461c8498dca63869756454253271ab627eb40225341b7fb8e9b6",
+      "bytes": 268306,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/f02/meridian-team-kit-original.webp",
+      "sha256": "7cf0a558fcdfe02bb0146bb942e401a72ee6b757b07a75bb6f06e12cb5886953",
+      "bytes": 266778,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/campus-hoodie-original.webp",
+      "sha256": "7deaaca9485e2a796c3aea8cf57d5ac585381cf0a13aa5f88a4e82ee30d21147",
+      "bytes": 249208,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/gold-track-kit-original.webp",
+      "sha256": "2d127044bb6509bc8446487e5b7ec3fb733ff5c0384b60e456f8930bf5dd8835",
+      "bytes": 256254,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/violet-basketball-kit-original.webp",
+      "sha256": "f3e02ce4cc2075b12a0f26f107e1bb18e54029dce5697e60d19d49e4efa61ee4",
+      "bytes": 236156,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/qinghe-hoodie-original.webp",
+      "sha256": "17df73a0993ee0597fa81e3b9043e1ab395f76449f47fd6c2e9d55a629f92ba0",
+      "bytes": 272190,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/maplewood-hoodie-original.webp",
+      "sha256": "09cf96176b1a5355e90436840c0c10e971f1fadc62d81d640cc0a1517f1a463b",
+      "bytes": 270882,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/dawnbridge-hoodie-original.webp",
+      "sha256": "2fb3ea3e0584840f972c7591a42ab044c17d5de240d4d8bd185caf38368ae6fc",
+      "bytes": 271956,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/asterwave-hoodie-original.webp",
+      "sha256": "e4da10d761e172e2e316461b266c2fff4172865c343b087be51499de9ad4b99c",
+      "bytes": 266174,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/meridian-hoodie-original.webp",
+      "sha256": "d9469066721c563a593336ebace4312c8a84abb82b2cf6109d12e1ddc44c03b0",
+      "bytes": 271192,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/qinghe-team-kit-original.webp",
+      "sha256": "5f9f3bebaf63e60a086d8ff79faa8248c4c10abaad7cb5663e5f82212c93f48f",
+      "bytes": 271004,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/maplewood-team-kit-original.webp",
+      "sha256": "d61020393cd94e277ea846482bbd466228552ff26956624e023f070f1344ba17",
+      "bytes": 268384,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/dawnbridge-team-kit-original.webp",
+      "sha256": "b7ba112807357e7da0a1c2e4b2dfc5924a22a3f6a837e0ef7acab470a9e1b50c",
+      "bytes": 270482,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/asterwave-team-kit-original.webp",
+      "sha256": "99114673bfbec6fbb6335b7142725bd2497fd7da7d91ad09fea4143f8e99d167",
+      "bytes": 267626,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/meridian-team-kit-original.webp",
+      "sha256": "4feb81f247dde698533838fa8c6542476686e3d5a5ec49bb9db226b0ac90408e",
+      "bytes": 265426,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/cream-cardigan-lilac-skirt-styled.webp",
+      "sha256": "823ec653513fe9937827d265e47bb80132b9eb5f37350f235b39543da660c8ae",
+      "bytes": 270014,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/sage-hoodie-jeans-styled.webp",
+      "sha256": "76c9c2b7b0bbaebc4de1a8b011bf6c57a8fd5228c5f0fe7ddc7c6e6a46ae01dd",
+      "bytes": 267398,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/orange-varsity-chinos-styled.webp",
+      "sha256": "46fcfb6f6dc90de448fd49c42fe0088d179652bec604321eff13c042a8043589",
+      "bytes": 273020,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/navy-overshirt-trousers-styled.webp",
+      "sha256": "4ef00cad58fe8ad1ef2890041cff7f3dcde74c6219b8ddbb128e564493d55ac0",
+      "bytes": 254822,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/cream-cardigan-lilac-skirt-extensions.webp",
+      "sha256": "dffbd0df28a0c3ff82e486a002431372f7b48200a7eca22ed272e62bed8741b9",
+      "bytes": 295236,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/sage-hoodie-jeans-extensions.webp",
+      "sha256": "ac0cc12f54aa45c1274042cabe68a0c68264a97d1ae785b5a0b8fef453367dfb",
+      "bytes": 298464,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/orange-varsity-chinos-extensions.webp",
+      "sha256": "7e5f38525c8ed732d8d30742b2c933987895c77579c6cf5df2cda4f3160996e8",
+      "bytes": 297488,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/navy-overshirt-trousers-extensions.webp",
+      "sha256": "a1605acd3d7cfc855c0bf8c0b9c2d8a911a706470dca2ea91ef06f1c414901bd",
+      "bytes": 287758,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/campus-hoodie-original.webp",
+      "sha256": "7d18342aa25fb08e2b194a52969cfec3839a7e00437db5bc6f18181ae5484e08",
+      "bytes": 254658,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/gold-track-kit-original.webp",
+      "sha256": "94bced8a80ac6c0064ad7e4427ee09c9db5421dc4456eb1388f74156c5514077",
+      "bytes": 268146,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/violet-basketball-kit-original.webp",
+      "sha256": "08ad348c68acd7aba4350c8fdbd63a46153c18fa397420d9b16e1bddc7356b02",
+      "bytes": 241580,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/qinghe-hoodie-original.webp",
+      "sha256": "16522bb2d87a3bf230cfb35c01e1f54bd3e8fe30adccf29e1c7bfba36cd78543",
+      "bytes": 270844,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/maplewood-hoodie-original.webp",
+      "sha256": "f2fc28dc231a335c08ef39f50c44d78f3e0bab61be938b57baaa6155bf66c125",
+      "bytes": 266448,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/dawnbridge-hoodie-original.webp",
+      "sha256": "09bd919fdaa563465bdb3b5ca1b93365594f56c9846f0395d1e4cbf298b0dc25",
+      "bytes": 266562,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/asterwave-hoodie-original.webp",
+      "sha256": "4bb1b4b032706464d6b1659f6e97878db2771cecefb5a02768ea887c23ec5659",
+      "bytes": 260036,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/meridian-hoodie-original.webp",
+      "sha256": "a203f8c071c8a1fded2e58ec72893a72d9fcce3716002719983e6ece9a50ff27",
+      "bytes": 265752,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/qinghe-team-kit-original.webp",
+      "sha256": "f1e64a94832e4daeecf3c144ebb925418cafac061c7c739d2b43623a50674919",
+      "bytes": 266204,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/maplewood-team-kit-original.webp",
+      "sha256": "2b737db5c7117c7afec1132510431ff0553b4387c8f622797d5e61832c1644e8",
+      "bytes": 263902,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/dawnbridge-team-kit-original.webp",
+      "sha256": "0da443067894a2418872d50c4cf52ab9d1146dc83306126661eac8aaa4b438d7",
+      "bytes": 262752,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/asterwave-team-kit-original.webp",
+      "sha256": "6a067e8f4aefdfb1214be6c1d6cc84d24622562d228f30d7152abcca9fb5007c",
+      "bytes": 260760,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/meridian-team-kit-original.webp",
+      "sha256": "75e6419d184b4ba66a84724213a11350a1cbf05a3ff587af01d36ba03ba7230c",
+      "bytes": 257696,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/cream-cardigan-lilac-skirt-tailored.webp",
+      "sha256": "9fcabec5fc514fdaaba3bc6f05bc9e4456375b3066583cbe8ca1314c24b06df9",
+      "bytes": 267756,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/sage-hoodie-jeans-tailored.webp",
+      "sha256": "8fd383851b476abd6089562636166bb03ab24ebe8c9ddd62d3dbbc8a62810fa9",
+      "bytes": 272872,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/orange-varsity-chinos-tailored.webp",
+      "sha256": "e493c9d7223c2b9c835e562e8cd9bbad2472fd7c9728e737192697c01dbcfaac",
+      "bytes": 271026,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/navy-overshirt-trousers-tailored.webp",
+      "sha256": "29066656a3a185ad1186d406413450f2f386748ca61074d2a6d0a2af37b57dd3",
+      "bytes": 255668,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/cream-cardigan-lilac-skirt-styled.webp",
+      "sha256": "6cf579bf279fc7f77bee81f12bfe1958d72dc92921fac591b3c1ff8ca5b0c902",
+      "bytes": 275458,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/sage-hoodie-jeans-styled.webp",
+      "sha256": "732a02846b7b94615c8d58a921fd8613067f06939010b935bec03c7fb1a511d3",
+      "bytes": 270872,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/orange-varsity-chinos-styled.webp",
+      "sha256": "36df6d5b0a974db966ba14b121aa4f724b9ee959048b1462ddb923cdb90aac40",
+      "bytes": 269196,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/navy-overshirt-trousers-styled.webp",
+      "sha256": "0e22eddbdf090910171d71b3a79ba4b7678e8b2e9dd28418192754e0e4863169",
+      "bytes": 254244,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/cream-cardigan-lilac-skirt-extensions.webp",
+      "sha256": "185836c007582edca851f39fd421ecf19c44900df316b25940adb283e82b6691",
+      "bytes": 282658,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/sage-hoodie-jeans-extensions.webp",
+      "sha256": "46561765644aa214aae34403d956d1f4166f45826c83a979da1cdf80b24772b2",
+      "bytes": 279342,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/orange-varsity-chinos-extensions.webp",
+      "sha256": "9f517d97e273e1fa70044a7307d9e0a060f6c96728f1e0fd1e6f3c1930d368ea",
+      "bytes": 276600,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/navy-overshirt-trousers-extensions.webp",
+      "sha256": "dffdfef95c1b85efd1cc967b8185907dde5610a7f1622800ed5b589283b431e8",
+      "bytes": 262546,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/run-1.webp",
+      "sha256": "2c4654433d5b7c40ee29f44c6a9b0946666361cff5e37a9a48407173960c85ff",
+      "bytes": 234028,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/run-2.webp",
+      "sha256": "961772b999487fe1257be877f44d0eff4d7d1f1a15d979bcc8e90052b616805b",
+      "bytes": 229904,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/run-3.webp",
+      "sha256": "36377a8de4c7a3515796fc7a35746c8dcf26a2abb08a2b15a0e8d1196e1685d6",
+      "bytes": 227894,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/run-4.webp",
+      "sha256": "a381759a7c154cd3da3153973f09f95b4d5f733fe355166a9699925fae0584aa",
+      "bytes": 238848,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/cartwheel-1.webp",
+      "sha256": "d08ebf07bf3706f8d489852d8eaa93e89e3bea326dc5ec04b5df12e8e7bdeb10",
+      "bytes": 198868,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/cartwheel-2.webp",
+      "sha256": "de3d387ba56cbee494de3b069230c8ec50be7dcdd07ea2bc8d1a6e08025c9a6a",
+      "bytes": 217370,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/cartwheel-3.webp",
+      "sha256": "c52e53012ab3e2ccccda1617a795fa470d4d12971698d1cd287dda72d7a4c82a",
+      "bytes": 201270,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/cartwheel-4.webp",
+      "sha256": "be82560265464e042cf38a3c8f02b168362fd537444f5e0814f0870418f54698",
+      "bytes": 205386,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/run-1.webp",
+      "sha256": "303216b8c45b5193167d56d55246100553acd05d91a5e41bbb6bd9bc30f71d91",
+      "bytes": 312106,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/run-2.webp",
+      "sha256": "afb3c35010f31ca33c595838415ccbc0cede220fc028ae4af797f87f246b8c83",
+      "bytes": 311800,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/run-3.webp",
+      "sha256": "e1cae6bceb3b7d152bbae18667626089a96bbecdd213df496879d5d4836a16f5",
+      "bytes": 289670,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/run-4.webp",
+      "sha256": "11acbecfab6932c91c98bf613ae417050ede42d47415672b5396981c9b2ce384",
+      "bytes": 319094,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/cartwheel-1.webp",
+      "sha256": "2e81bea217a280327b0a44330924ac4da714f94f75520e2170cd3b75062cc213",
+      "bytes": 233098,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/cartwheel-2.webp",
+      "sha256": "0dd5a3494c44fdd72617eb3a2102ebad228c32859f3482089d5d8bf899bcb49c",
+      "bytes": 267294,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/cartwheel-3.webp",
+      "sha256": "51657538e6ab478bc10412edfe2be375235028a7873e973992ae3a6ba58c1a15",
+      "bytes": 248648,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/cartwheel-4.webp",
+      "sha256": "55b2821c8631cf7ffdd267dfaf79ca772bcbe949f6b83693628213b506af5121",
+      "bytes": 253812,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/run-1.webp",
+      "sha256": "917a4f4d81d39d42b95aa3475111161000e3151f18b2613a40858f196fda38bf",
+      "bytes": 262026,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/run-2.webp",
+      "sha256": "f41e38a6d5da2755c8fcd034fa8b3d34f44cc9756dc03c7722b482d8694dd71c",
+      "bytes": 249754,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/run-3.webp",
+      "sha256": "50429c91fa8a49c640421a8ad487d23e50c9e2528ff787e885da66359cb34acf",
+      "bytes": 260040,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/run-4.webp",
+      "sha256": "bb49e5e98693be00dcc57722741626dc11a88ca3547021e5b85f5c6852fd8316",
+      "bytes": 223276,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/cartwheel-1.webp",
+      "sha256": "ebe553553726623ce5d8d302bbd6996f62de2e7413f913a10f9ed72b256dbe8e",
+      "bytes": 209142,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/cartwheel-2.webp",
+      "sha256": "773509f3408a6de07d17ec470da056d167ef72da6b6245de24abf4598fbe9382",
+      "bytes": 247718,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/cartwheel-3.webp",
+      "sha256": "6a664eb9290c16a9619342f289b75b7e2e5a39f6b8df679a276b88a7bc4db7d7",
+      "bytes": 220438,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/cartwheel-4.webp",
+      "sha256": "7a96b2ca559447463f6a95972456a984001a41eaa5f3b1a916d4d3ffc5d06e52",
+      "bytes": 216924,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/run-1.webp",
+      "sha256": "da7595f4708480b65dde3f2a789501d7b126d6084cf6d41d81a1d8f9a0fe1677",
+      "bytes": 245592,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/run-2.webp",
+      "sha256": "b9a688f6c14b95b2c96f576883260bc0a46c7fc5269c6016f297019e0c590d5f",
+      "bytes": 217396,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/run-3.webp",
+      "sha256": "8db94a24a48a1368f8a83cd11c3d0958941d6e59c25b28a32ae42102204c1c96",
+      "bytes": 247708,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/run-4.webp",
+      "sha256": "30f0968ba600665bcd7b48602305bc2ede17ed9b53e2bee668dd7b9313eac806",
+      "bytes": 246402,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/cartwheel-1.webp",
+      "sha256": "309e75c292d2010926e07ab1a60c844163dade492ec4fda71720c8d9846c46a7",
+      "bytes": 215354,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/cartwheel-2.webp",
+      "sha256": "955eaafa5145f81942bcf625c7fec5a2abc7326a171a2b64962eb1ef5aad24d4",
+      "bytes": 234458,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/cartwheel-3.webp",
+      "sha256": "f0cb823f7ae4f9e654a6551ac162f64c5f65ae423168443fa6c408aa82403a40",
+      "bytes": 215030,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/cartwheel-4.webp",
+      "sha256": "697a00aaa8581a22ef0d9a93ce6ee9c0885715ec5cfd6b854e7f77d960c182df",
+      "bytes": 213296,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/run-1.webp",
+      "sha256": "6764b2100acb0e487b407693e6c1cac3739b5b4815431b46a20899f55388cc0e",
+      "bytes": 230796,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/run-2.webp",
+      "sha256": "486dce09895501dab6f856548d02b862989f749584734df9e145f0b98e1f16e9",
+      "bytes": 210942,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/run-3.webp",
+      "sha256": "0882f9e541e95a3b7f81dfbfb3c01834aacba93653423d9e020629be2db44841",
+      "bytes": 226956,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/run-4.webp",
+      "sha256": "9979e1d3712c8b7771dd6c241645a2700e8e914979286903f858c1f579fbe422",
+      "bytes": 229032,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/cartwheel-1.webp",
+      "sha256": "5be7cec92147853488b8ab916bca992dc847e2a94d3428308def320c18c7a5c0",
+      "bytes": 198298,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/cartwheel-2.webp",
+      "sha256": "5ed4c9d85e7b3f882b6dbdfeb3065818810ee8bbbf26b2adf87896769b01b06b",
+      "bytes": 234602,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/cartwheel-3.webp",
+      "sha256": "3aa38bfc72b4502efad10976f84b2aa66d0a1d6f5d9f7454d0260c2387629f27",
+      "bytes": 204068,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/cartwheel-4.webp",
+      "sha256": "eec1263729b5e83dd1c9fbcce508622ce98b59565f5c22161a4454ce75f9a570",
+      "bytes": 211096,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/run-1.webp",
+      "sha256": "936dbf29463a866e6649f79f0f6b9f68a2040b0fe7bceb6b7c8cf7e825b2bc62",
+      "bytes": 249434,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/run-2.webp",
+      "sha256": "301a290647e87f933461cb20e459962f0d153c1f58256d74e140de7b07eddb6e",
+      "bytes": 252046,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/run-3.webp",
+      "sha256": "851f5dabceb27284e52fd8b05e783841fa9e1f8b027678cbc9abe43a5b03cd5e",
+      "bytes": 242938,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/run-4.webp",
+      "sha256": "cd8f42fd443fb8c32a67ee0461eedd633e26817c7392d5b6a54656d63808e65c",
+      "bytes": 236028,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/cartwheel-1.webp",
+      "sha256": "25fc2902ba52880b24a412094a36e71ad9f9ee0d20627f9f62b2ce1ca135cc6e",
+      "bytes": 218622,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/cartwheel-2.webp",
+      "sha256": "b6246696497f2751f8fe71af502e32508c0fc0bd8ca9bd14007b7018cf9e46cf",
+      "bytes": 219200,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/cartwheel-3.webp",
+      "sha256": "a060f66f409e4f53222e7230b495c1d6249a935e9266f4d96928fc4f0dd79aa1",
+      "bytes": 206592,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/cartwheel-4.webp",
+      "sha256": "ea5826d215f9f92b59eb5322b0ea377b176033e6f961d78b425cf6bb27d93e46",
+      "bytes": 213006,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/run-1.webp",
+      "sha256": "eb06ba2314b8a6a81e9e7ff8c3b8d2d6a025ae93e0ec494180006f9d7eff4fda",
+      "bytes": 251878,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/run-2.webp",
+      "sha256": "758ef54f153ed9e3a8212e28925ba8916070c32533803c497bc7a8d9feaef525",
+      "bytes": 252922,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/run-3.webp",
+      "sha256": "b8369130deee1a481e2f247297a222b10508274f46922c55fe92d5de97a23dc9",
+      "bytes": 251368,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/run-4.webp",
+      "sha256": "97115a9c08cad0d495a94651fc6597a68e7415cefc5902303a69361860a7706e",
+      "bytes": 244376,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/cartwheel-1.webp",
+      "sha256": "6d1b3db3dd5625fc536b02811cdd076e1fdb9babf0d8dee91eb40757385fe820",
+      "bytes": 239116,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/cartwheel-2.webp",
+      "sha256": "6e7815ecd3b422d131046b159be341acedc15f5b155ee512c93cd247912314c6",
+      "bytes": 272060,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/cartwheel-3.webp",
+      "sha256": "7b85cf3676309978fa42af7ee4875e7a68305c26471b3d88862ac66c0e6f099c",
+      "bytes": 240192,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/cartwheel-4.webp",
+      "sha256": "bdd3c4c1161b1d222a404e13ff0ffbb4fc20a69b902dbca009e7d7660db980ce",
+      "bytes": 251824,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/run-1.webp",
+      "sha256": "91e39f6af516e7142b028a3e8737924657a1b26151a2e2381a313ecdb52f3429",
+      "bytes": 244802,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/run-2.webp",
+      "sha256": "cbaa6b0467457f490f1239f463df51fe4ebc172c8ce8d92b346676d5e5db3e21",
+      "bytes": 205002,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/run-3.webp",
+      "sha256": "d2d11acc3999b036081be91bfde603d87ceabe8a285b67a64f71267199f7658c",
+      "bytes": 230696,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/run-4.webp",
+      "sha256": "3905da8f283ee261ba52b8efecc2a5f25e8f21b03b84c7dc9bec5af096e67061",
+      "bytes": 199866,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/cartwheel-1.webp",
+      "sha256": "759fdec5b18143312708efff5e5608ec24540c06e7732789c7a6ce43ba254435",
+      "bytes": 191642,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/cartwheel-2.webp",
+      "sha256": "ededd65ca5e28e02d9f486ad43e0c6066c05f2ebb93d0e6a2f652305b5b7c339",
+      "bytes": 208728,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/cartwheel-3.webp",
+      "sha256": "b4e7d6600ec456d80219406ab18d141a44323def3ee9525ebe0d65ef801e18da",
+      "bytes": 197612,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/cartwheel-4.webp",
+      "sha256": "86bfbed50f84e16e839bad7916520c474fe35ed16c776380f90a6f49aa705c9a",
+      "bytes": 181542,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/run-1.webp",
+      "sha256": "5c8db607b41854f1c3b3f3d4fe3d696d2cb14dd1aac0fb59f54b474711fb349d",
+      "bytes": 243856,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/run-2.webp",
+      "sha256": "13486cb13550d2779b505efaac05710ab689faf8d82e1a39d2ab58a11f2917b3",
+      "bytes": 211768,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/run-3.webp",
+      "sha256": "339436ae84f3cfb1c914028489838e06a8532383ce69fd9b774d7afd9fb3c7b5",
+      "bytes": 229980,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/run-4.webp",
+      "sha256": "1498a24fa198fc67e3de31c0ca946e339f280739b9cee1f9e8c456b0374fd7d3",
+      "bytes": 213542,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/cartwheel-1.webp",
+      "sha256": "063fd3ec14e6dc760394f32446dda31612c54cc28f36568e293f364529425e9d",
+      "bytes": 202312,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/cartwheel-2.webp",
+      "sha256": "80ead8a49f74678cb36fd3aeff58ba80c673f1d971aa8364587c935f26c7bdcc",
+      "bytes": 219732,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/cartwheel-3.webp",
+      "sha256": "5897fbee09c760a0ca99cbb13718770f3865fc8403bccd43884f7c27907ba019",
+      "bytes": 212666,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/cartwheel-4.webp",
+      "sha256": "ffd9106c9742ba4cc68dda87b5d64f8cf83e518717fd1b4184002c0636238fb2",
+      "bytes": 216288,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/run-1.webp",
+      "sha256": "f0a7055181c9b00864d8bb875ea8bd2f01a0e783201ddb03a0385c8c1e074590",
+      "bytes": 224754,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/run-2.webp",
+      "sha256": "64b16691b8a3a1088167ca6369c4fe8970f0956f5648848f5e187f36637cd7cd",
+      "bytes": 188458,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/run-3.webp",
+      "sha256": "1402a9b0abfdca525aa2c8a7e06caa44df163c76b0de7bc17af76432cef0789f",
+      "bytes": 226576,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/run-4.webp",
+      "sha256": "962ec28216c987fd66a19d08252077e982a7e4b4c2c7b97c7a4aa7ad92492600",
+      "bytes": 195478,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/cartwheel-1.webp",
+      "sha256": "e3eea2fd26972d9e4afca55bc4e837e9c7fef66d102a65bd27912f9d41171f71",
+      "bytes": 171754,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/cartwheel-2.webp",
+      "sha256": "92353415b50b2210ac5592761fdfdb69c8944a2602125e7a95feef68940d38d9",
+      "bytes": 184500,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/cartwheel-3.webp",
+      "sha256": "4549bd5e42eb6e945f88b3432714e45dc162b07b2574ec400deae279c404cdd1",
+      "bytes": 180490,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/cartwheel-4.webp",
+      "sha256": "f442751187134de2cbc5080c264ae1271c56aada65b3f2a3480884698c8ae0ee",
+      "bytes": 178722,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/run-1.webp",
+      "sha256": "e155cb8d30f7eb88e92e953e6ec9669df9f548fa733fb3d6ff26a41ac091590c",
+      "bytes": 230260,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/run-2.webp",
+      "sha256": "d5097ecd2e1b79d033b9b85c99ad20ef789c3a6e024bee59a9f618481ce7aac5",
+      "bytes": 207222,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/run-3.webp",
+      "sha256": "98a7fa9636d940fb0f59bebb0cd20cda8fbf9d21cb689df1e5e98faa4dd3161e",
+      "bytes": 235644,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/run-4.webp",
+      "sha256": "cb310a36b3b2bb272beb4529a5a245a91ce9384a73f25847dcd90b0caee8a9a2",
+      "bytes": 190042,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/cartwheel-1.webp",
+      "sha256": "d81af45a5913c7bddc82ca71d190761ee7f6445ee467a554be7dc18f3201e809",
+      "bytes": 221740,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/cartwheel-2.webp",
+      "sha256": "98360e17969b04a8001cf95d0fcad119939dfa4d90a8bf1b71ef5201bd2b78b6",
+      "bytes": 238814,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/cartwheel-3.webp",
+      "sha256": "792dd842d2ea35c6b519e15d6e6b8c792ef2b035d3243a3ac3663e529e66879f",
+      "bytes": 221500,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/cartwheel-4.webp",
+      "sha256": "77052bbe432d216d2ff7e522a8bd6febd0353aafdb10602ce46bf9ce0da9f2b7",
+      "bytes": 224400,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/run-1.webp",
+      "sha256": "b97501928441f7805de2e459a0e62bc35e481d4e3f58cdfbbb630b65cbdc0eb6",
+      "bytes": 239524,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/run-2.webp",
+      "sha256": "3c6b8903719e524b9c8404a23f97047a843829c91a8d0c5f8f5e059cc2420aea",
+      "bytes": 230958,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/run-3.webp",
+      "sha256": "45669cefadeb6f9ca846926e88544843d1e4d1942fefdc0fc1f7e63dc3bd7f7f",
+      "bytes": 231588,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/run-4.webp",
+      "sha256": "603707d487ab3dbae9f0f0fcdfd66225d7ef52426450b00bfb01ce71e8f4fa1f",
+      "bytes": 224844,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/cartwheel-1.webp",
+      "sha256": "f4f3a8df900f71dc9f3649bfde0eb2b4cf374eefc0ed1edb0322183a717d47fa",
+      "bytes": 207240,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/cartwheel-2.webp",
+      "sha256": "0ff1a7981f4db39f0d2140de101168c8d3a48f0e4dce3fff8c9b94f494691deb",
+      "bytes": 222878,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/cartwheel-3.webp",
+      "sha256": "7809d864fcfa6f9b7c712a9055924ee86f8eed07a5cc7773a79129c5a9f573d8",
+      "bytes": 198908,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/cartwheel-4.webp",
+      "sha256": "85c998789b1bf80fec31b5f11f9c2a638376f9818fc48b9098c951f638f2e5bb",
+      "bytes": 205110,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/run-1.webp",
+      "sha256": "a24ec36d2d28a8f84a87f8444dd9a12270eb05bc7c8ae8507722181ce15db09d",
+      "bytes": 248706,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/run-2.webp",
+      "sha256": "b16a1723ec7a2fddabf5b65b0f373e49e0f57faf418aaaec15d1cf950ed147e9",
+      "bytes": 196198,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/run-3.webp",
+      "sha256": "700fe0a70af4f154b19f482548ddc9be8282e8a0e8ddceb9d079c59046c282d2",
+      "bytes": 237718,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/run-4.webp",
+      "sha256": "a0b043811daaebf610a50925b88f7ae10c6c009c4103772cf237413a2023c091",
+      "bytes": 237040,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/cartwheel-1.webp",
+      "sha256": "1abb320935fceb5559d491c949115be222f85706016f77d755a75fc5df1f5dd6",
+      "bytes": 210194,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/cartwheel-2.webp",
+      "sha256": "c614d250fd73039f7b056a6f3c031afd4ddc4e11dd4ba6fb1fbec0facee08e67",
+      "bytes": 234188,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/cartwheel-3.webp",
+      "sha256": "eca81e2777e1d9786671e2a25bfeba247f9c016a68d976ec380cd4d9e193ce3f",
+      "bytes": 212566,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/cartwheel-4.webp",
+      "sha256": "554bb6d83d4bc25b5b37952abd88c4ba38313a8175fee7cd68bdba42c1d16080",
+      "bytes": 223474,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/run-1.webp",
+      "sha256": "8da42c61a439888cab45da61128521dc5f95adf9f7053cd085e01d20819cbca6",
+      "bytes": 256910,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/run-2.webp",
+      "sha256": "057117273940dc6aaae843c326ebfbf6caca5320d1ba3a2b5c61f45ba9549b67",
+      "bytes": 217690,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/run-3.webp",
+      "sha256": "c31bd8147fab566bb327b6d13ea64ce12f2468997a17d05d1b83d4175c5b9151",
+      "bytes": 231906,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/run-4.webp",
+      "sha256": "70abeafb4938dcd135e4a92cbea345207b7dac93f130a24d7cfd25e1e00f1905",
+      "bytes": 228288,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/cartwheel-1.webp",
+      "sha256": "8a96973a683f1d0e0c2d0a71b02204bb6583efea4682ddb432fcd80cb21a7554",
+      "bytes": 206914,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/cartwheel-2.webp",
+      "sha256": "ec2fb18413e825a352b906d37d78632b17a638d6b2c46e63e8422441ea1e797f",
+      "bytes": 225098,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/cartwheel-3.webp",
+      "sha256": "1f7e355b850da9120c6075e11c583ea4f55d30509afa388af832b93c425899b9",
+      "bytes": 200434,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/cartwheel-4.webp",
+      "sha256": "164025f074e3a6e07ee7340548d0140b1107d86dad98c5126b4beba6991c0af5",
+      "bytes": 207298,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/run-1.webp",
+      "sha256": "e639a868463a185d0119d0e838d75766a5b1f7ec381334a58896e237bb2e3cd4",
+      "bytes": 227634,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/run-2.webp",
+      "sha256": "32eecbc7bb16755818328653bb1651eb4a716d0a216c0370e7cdc7269168957a",
+      "bytes": 219666,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/run-3.webp",
+      "sha256": "eb6c8de46ef53fc64b810da0f75c0692c49dfec066ebb916340232bc0034088d",
+      "bytes": 192074,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/run-4.webp",
+      "sha256": "d8adc8a41103bfe9c594af821ce67091ff1e8c6ff32f146b2be754d0e4a08c50",
+      "bytes": 197206,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/cartwheel-1.webp",
+      "sha256": "40c7b5d03df83b39a7902e63e93d5029ae40e6aaf682e310934136f701e2908a",
+      "bytes": 174556,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/cartwheel-2.webp",
+      "sha256": "062eb5ce2cae026e968e9fabe7ee09dcb6bdce69cfb3b8c288f8ae8ec8192da9",
+      "bytes": 189576,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/cartwheel-3.webp",
+      "sha256": "adfdd2a6b0722be45e1fc702d82619b22c2a4d7029ce6b75677c005c2a3e48a9",
+      "bytes": 184928,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/cartwheel-4.webp",
+      "sha256": "e9335535da2b4b812c15e4a707d4acc2dd9a270cd4b1de9335fe8699d1705e42",
+      "bytes": 186036,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/run-1.webp",
+      "sha256": "cd116b67bb69c0f661745cc23df3e09a856ea5e6d6c0e32322a4e6ec307331f4",
+      "bytes": 241166,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/run-2.webp",
+      "sha256": "c4eafdff3271fea2be594816c2647cee88c26283951fe74e4dc9ed703ff53869",
+      "bytes": 215678,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/run-3.webp",
+      "sha256": "9c7295fdc9328d2c18f57d911eb0ed48f27152381c5aa7ed60d9d5ec57cdefac",
+      "bytes": 226552,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/run-4.webp",
+      "sha256": "775a2ab7566160620831d85fb10fe0435b0ea7d905e5b9b57a273b3da9d7b192",
+      "bytes": 224416,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/cartwheel-1.webp",
+      "sha256": "eed378351a316f586b3a85dbc85f37a39b6e3dfc53a928d097c81bbf3056a957",
+      "bytes": 172934,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/cartwheel-2.webp",
+      "sha256": "7cb425bcb710a80ef52e98f8be06248b1040abd8e79510fc026d0e7e53353365",
+      "bytes": 188172,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/cartwheel-3.webp",
+      "sha256": "37f5d67f42fc0c068d79d5aceace584dcdf967e4752abb85c03cc5013d2f1ace",
+      "bytes": 173502,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/cartwheel-4.webp",
+      "sha256": "e625865c1a2c4e55b4d684add3a335054838d0c054fa4e910da713ca3fcbdb6d",
+      "bytes": 188020,
+      "width": 768,
+      "height": 960,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/campus-hoodie-original.hair-mask.png",
+      "sha256": "681d5e28645308e748222241163466d7b5e3a5a1dfb0fa591a5f11cd7c8be3fa",
+      "bytes": 4932,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/gold-track-kit-original.hair-mask.png",
+      "sha256": "64499f57550714ae40a84342ccbae224ff79a65f9b4661a143c2af34fd2cf47f",
+      "bytes": 4844,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/violet-basketball-kit-original.hair-mask.png",
+      "sha256": "b3bfa88106e218e6ff82a986bb25793c750b7c24e4debf79f82fae87f2923db5",
+      "bytes": 4800,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/qinghe-hoodie-original.hair-mask.png",
+      "sha256": "3005660ad33148a42c59fcf723a9bd1c12685e19346bdf9c38fbd3621dcfb13d",
+      "bytes": 4948,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/maplewood-hoodie-original.hair-mask.png",
+      "sha256": "8ac42440a677633718fb64c9b8585bed606e73b514a076b9d33a82c9b6ba219f",
+      "bytes": 4850,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/dawnbridge-hoodie-original.hair-mask.png",
+      "sha256": "9071384cbcfe48f6e3bdc76512bf7734ec1b46f6d756b155acf9c149d0760929",
+      "bytes": 4920,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/asterwave-hoodie-original.hair-mask.png",
+      "sha256": "297fcce9cf2f50317bd91b9d98c1eec5edf1a145e62db7aa1b0f8bc920686788",
+      "bytes": 5037,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/meridian-hoodie-original.hair-mask.png",
+      "sha256": "4dfbf335dbbf334c6c8544a24b36406bd1f2e5571dfcd3a2fd69e18d9e47ac21",
+      "bytes": 4863,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/qinghe-team-kit-original.hair-mask.png",
+      "sha256": "21fead8ae283ff643ffdd47bf791e419ef401191974f0f71fd7eea8f95e856af",
+      "bytes": 4765,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/maplewood-team-kit-original.hair-mask.png",
+      "sha256": "738ffcb975da5a5aac96566c93e737ac69cb06f2661b43bf9dbbdd3faeaf92ed",
+      "bytes": 4717,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/dawnbridge-team-kit-original.hair-mask.png",
+      "sha256": "8e7eb5304ee7188c95f3328ccbe0225b8152357cc4105fcbe865ec0fc5ad9370",
+      "bytes": 4657,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/asterwave-team-kit-original.hair-mask.png",
+      "sha256": "40d4057188aeaf0d33d10841a6d138b97ebd86f2b18d7d180b0c895c1e46198e",
+      "bytes": 4790,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m01/meridian-team-kit-original.hair-mask.png",
+      "sha256": "9f12734d91c1f6884b786f5cc321c8555646d259865904b38ac28bf4375f87be",
+      "bytes": 4660,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/campus-hoodie-original.hair-mask.png",
+      "sha256": "0307044bb2a606a71b7c6687deb0149c7d0540585319a2a4ebc0014f8a094599",
+      "bytes": 4682,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/gold-track-kit-original.hair-mask.png",
+      "sha256": "74f7a0800ed30b5897f51c8ec5b41bafe5514e916c22a16d1e04d30d5d8919ae",
+      "bytes": 4615,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/violet-basketball-kit-original.hair-mask.png",
+      "sha256": "65638b7f14693b99a235a136324be8916166797a8ca06d1d18ac373bf2a1e881",
+      "bytes": 4670,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/qinghe-hoodie-original.hair-mask.png",
+      "sha256": "d15109de8771dca9ad5231514a0e7b1f4546a1bec14816572b17edb1825bed89",
+      "bytes": 4573,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/maplewood-hoodie-original.hair-mask.png",
+      "sha256": "26f609cbe5a33e863430e656bdef481088ac33ce2dc8dae6970c9282c77fc21d",
+      "bytes": 4553,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/dawnbridge-hoodie-original.hair-mask.png",
+      "sha256": "597a5de749bdf080a2f2800afe51136f536cd1773b1c3a5ff824a00e4674a16c",
+      "bytes": 4633,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/asterwave-hoodie-original.hair-mask.png",
+      "sha256": "be19ea1b628ca34d89a37380fa8b146841f23dc015f77d37da7ef13dc653fcc9",
+      "bytes": 4572,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/meridian-hoodie-original.hair-mask.png",
+      "sha256": "21a07eb3449e70c49ed93f91dc716e32a867c2c188552684105654084249f88a",
+      "bytes": 4457,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/qinghe-team-kit-original.hair-mask.png",
+      "sha256": "aec7a323c1203787439454e25e7731086ac1c8991df9cb26ebc5cb821a866b31",
+      "bytes": 4545,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/maplewood-team-kit-original.hair-mask.png",
+      "sha256": "c9d12ad8cd7f68fbe5b62f16dc3a1d8ba96a0993e3db999526bc09b963150ec9",
+      "bytes": 4651,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/dawnbridge-team-kit-original.hair-mask.png",
+      "sha256": "3d34786296425d3b39cc7d9e4dea64b5413a0cecec7afad8ba7e2355546b157d",
+      "bytes": 4621,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/asterwave-team-kit-original.hair-mask.png",
+      "sha256": "492eae0bb507200cde6950e56e38ea6e001ccf582ed7284830527d44ccd7dfde",
+      "bytes": 4567,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    },
+    {
+      "path": "public/assets/characters/avatar-v5/standing/m02/meridian-team-kit-original.hair-mask.png",
+      "sha256": "a4c5f63e6471d093bdd193a2f59ef6a0e34371ec734a1bed74d490f015068a60",
+      "bytes": 4658,
+      "width": 768,
+      "height": 1152,
+      "policy": "add-only"
+    }
+  ],
+  "standing": [
+    {
+      "identity": "childF01",
+      "outfit": "campus-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/campus-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "gold-track-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/gold-track-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "violet-basketball-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/violet-basketball-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "qinghe-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/qinghe-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "maplewood-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/maplewood-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "dawnbridge-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/dawnbridge-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "asterwave-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/asterwave-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "meridian-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/meridian-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "qinghe-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/qinghe-team-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "maplewood-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/maplewood-team-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "dawnbridge-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/dawnbridge-team-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "asterwave-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/asterwave-team-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "meridian-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f01/meridian-team-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v5/standing/f01/cream-cardigan-lilac-skirt-tailored.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "sage-hoodie-jeans",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v5/standing/f01/sage-hoodie-jeans-tailored.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "orange-varsity-chinos",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v5/standing/f01/orange-varsity-chinos-tailored.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "navy-overshirt-trousers",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v5/standing/f01/navy-overshirt-trousers-tailored.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/f01/cream-cardigan-lilac-skirt-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "sage-hoodie-jeans",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/f01/sage-hoodie-jeans-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "orange-varsity-chinos",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/f01/orange-varsity-chinos-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "navy-overshirt-trousers",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/f01/navy-overshirt-trousers-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "sage-hoodie-jeans",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/f01/sage-hoodie-jeans-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "orange-varsity-chinos",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/f01/orange-varsity-chinos-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "navy-overshirt-trousers",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/f01/navy-overshirt-trousers-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "campus-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/campus-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "gold-track-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/gold-track-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "violet-basketball-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/violet-basketball-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "qinghe-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/qinghe-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "maplewood-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/maplewood-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "dawnbridge-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/dawnbridge-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "asterwave-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/asterwave-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "meridian-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/meridian-hoodie-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "qinghe-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/qinghe-team-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "maplewood-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/maplewood-team-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "dawnbridge-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/dawnbridge-team-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "asterwave-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/asterwave-team-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "meridian-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/f02/meridian-team-kit-original.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "campus-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/campus-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/campus-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "gold-track-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/gold-track-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/gold-track-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "violet-basketball-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/violet-basketball-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/violet-basketball-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "qinghe-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/qinghe-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/qinghe-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "maplewood-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/maplewood-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/maplewood-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "dawnbridge-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/dawnbridge-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/dawnbridge-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "asterwave-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/asterwave-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/asterwave-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "meridian-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/meridian-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/meridian-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "qinghe-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/qinghe-team-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/qinghe-team-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "maplewood-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/maplewood-team-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/maplewood-team-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "dawnbridge-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/dawnbridge-team-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/dawnbridge-team-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "asterwave-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/asterwave-team-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/asterwave-team-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "meridian-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m01/meridian-team-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m01/meridian-team-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/m01/cream-cardigan-lilac-skirt-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "sage-hoodie-jeans",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/m01/sage-hoodie-jeans-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "orange-varsity-chinos",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/m01/orange-varsity-chinos-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "navy-overshirt-trousers",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/m01/navy-overshirt-trousers-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/m01/cream-cardigan-lilac-skirt-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "sage-hoodie-jeans",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/m01/sage-hoodie-jeans-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "orange-varsity-chinos",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/m01/orange-varsity-chinos-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "navy-overshirt-trousers",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/m01/navy-overshirt-trousers-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "campus-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/campus-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/campus-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "gold-track-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/gold-track-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/gold-track-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "violet-basketball-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/violet-basketball-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/violet-basketball-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "qinghe-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/qinghe-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/qinghe-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "maplewood-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/maplewood-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/maplewood-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "dawnbridge-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/dawnbridge-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/dawnbridge-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "asterwave-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/asterwave-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/asterwave-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "meridian-hoodie",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/meridian-hoodie-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/meridian-hoodie-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "qinghe-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/qinghe-team-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/qinghe-team-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "maplewood-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/maplewood-team-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/maplewood-team-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "dawnbridge-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/dawnbridge-team-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/dawnbridge-team-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "asterwave-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/asterwave-team-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/asterwave-team-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "meridian-team-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v5/standing/m02/meridian-team-kit-original.webp",
+      "status": "verified-complete-v5-exact-mask",
+      "mask": "/assets/characters/avatar-v5/standing/m02/meridian-team-kit-original.hair-mask.png"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v5/standing/m02/cream-cardigan-lilac-skirt-tailored.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "sage-hoodie-jeans",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v5/standing/m02/sage-hoodie-jeans-tailored.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "orange-varsity-chinos",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v5/standing/m02/orange-varsity-chinos-tailored.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "navy-overshirt-trousers",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v5/standing/m02/navy-overshirt-trousers-tailored.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/m02/cream-cardigan-lilac-skirt-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "sage-hoodie-jeans",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/m02/sage-hoodie-jeans-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "orange-varsity-chinos",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/m02/orange-varsity-chinos-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "navy-overshirt-trousers",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v5/standing/m02/navy-overshirt-trousers-styled.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/m02/cream-cardigan-lilac-skirt-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "sage-hoodie-jeans",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/m02/sage-hoodie-jeans-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "orange-varsity-chinos",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/m02/orange-varsity-chinos-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "navy-overshirt-trousers",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v5/standing/m02/navy-overshirt-trousers-extensions.webp",
+      "status": "verified-complete-v5-natural"
+    }
+  ],
+  "motion": [
+    {
+      "identity": "childF01",
+      "style": "original",
+      "outfit": "navy-overshirt-trousers",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF01",
+      "style": "original",
+      "outfit": "navy-overshirt-trousers",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/f01/navy-overshirt-trousers/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF01",
+      "style": "original",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF01",
+      "style": "original",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/f01/cream-cardigan-lilac-skirt/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF01",
+      "style": "original",
+      "outfit": "orange-varsity-chinos",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF01",
+      "style": "original",
+      "outfit": "orange-varsity-chinos",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/f01/orange-varsity-chinos/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF01",
+      "style": "original",
+      "outfit": "sage-hoodie-jeans",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF01",
+      "style": "original",
+      "outfit": "sage-hoodie-jeans",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/f01/sage-hoodie-jeans/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF02",
+      "style": "original",
+      "outfit": "navy-overshirt-trousers",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF02",
+      "style": "original",
+      "outfit": "navy-overshirt-trousers",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/f02/navy-overshirt-trousers/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF02",
+      "style": "original",
+      "outfit": "orange-varsity-chinos",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF02",
+      "style": "original",
+      "outfit": "orange-varsity-chinos",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/f02/orange-varsity-chinos/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF02",
+      "style": "original",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF02",
+      "style": "original",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/f02/cream-cardigan-lilac-skirt/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF02",
+      "style": "original",
+      "outfit": "sage-hoodie-jeans",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childF02",
+      "style": "original",
+      "outfit": "sage-hoodie-jeans",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/f02/sage-hoodie-jeans/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM01",
+      "style": "original",
+      "outfit": "orange-varsity-chinos",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM01",
+      "style": "original",
+      "outfit": "orange-varsity-chinos",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/m01/orange-varsity-chinos/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM01",
+      "style": "original",
+      "outfit": "sage-hoodie-jeans",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM01",
+      "style": "original",
+      "outfit": "sage-hoodie-jeans",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/m01/sage-hoodie-jeans/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM01",
+      "style": "original",
+      "outfit": "navy-overshirt-trousers",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM01",
+      "style": "original",
+      "outfit": "navy-overshirt-trousers",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/m01/navy-overshirt-trousers/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM01",
+      "style": "original",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM01",
+      "style": "original",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/m01/cream-cardigan-lilac-skirt/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM02",
+      "style": "original",
+      "outfit": "sage-hoodie-jeans",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM02",
+      "style": "original",
+      "outfit": "sage-hoodie-jeans",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/m02/sage-hoodie-jeans/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM02",
+      "style": "original",
+      "outfit": "orange-varsity-chinos",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM02",
+      "style": "original",
+      "outfit": "orange-varsity-chinos",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/m02/orange-varsity-chinos/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM02",
+      "style": "original",
+      "outfit": "navy-overshirt-trousers",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM02",
+      "style": "original",
+      "outfit": "navy-overshirt-trousers",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/m02/navy-overshirt-trousers/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM02",
+      "style": "original",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "mode": "run",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/run-1.webp",
+        "/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/run-2.webp",
+        "/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/run-3.webp",
+        "/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/run-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    },
+    {
+      "identity": "childM02",
+      "style": "original",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "mode": "cartwheel",
+      "frames": [
+        "/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/cartwheel-1.webp",
+        "/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/cartwheel-2.webp",
+        "/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/cartwheel-3.webp",
+        "/assets/characters/avatar-v5/motion/m02/cream-cardigan-lilac-skirt/original/cartwheel-4.webp"
+      ],
+      "footwear": "outfit-shoes",
+      "reverseTravel": false
+    }
+  ],
+  "rejected": [
+    [
+      "v5daily_m01_tailored",
+      "incorrect connected figures"
+    ]
+  ],
+  "coverage": {
+    "standingAdded": 83,
+    "motionSetsAdded": 32,
+    "motionFramesAdded": 128,
+    "standingDyeMasksAdded": 26
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": "v005.1",
+  "title": "Elite school cards and scene composition repair",
+  "created": "2026-11-10",
+  "runtimeRoot": "/assets",
+  "assets": [
+    {
+      "id": "schoolCard.asterwave.eliteStarfield",
+      "path": "/assets/schools/cards/school_card_asterwave_elite_starfield_v0051.webp",
+      "master": "masters/schools/cards/school_card_asterwave_elite_starfield_v0051.png",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "use": "Asterwave elite school selection card only",
+      "sha256": "04c7d244d8956015fd3132e6a393ff0a2ec98645ebbf7b0f92f85237b6d4147d"
+    },
+    {
+      "id": "schoolCard.meridian.eliteStarfield",
+      "path": "/assets/schools/cards/school_card_meridian_elite_starfield_v0051.webp",
+      "master": "masters/schools/cards/school_card_meridian_elite_starfield_v0051.png",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "use": "Meridian elite school selection card only",
+      "sha256": "795348e6ff09b37bfe9029c3c73fc249b1f6d0e5565ccf09e45ae7ccbd4034a2"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+import { copyByLocale } from '../i18n/copy';
+
+export const AFTERWORD_GROWTH = copyByLocale(
+  ['letter','prep','later','certificate','dizzy','speech','caps','library','future','pause','play'],
+  {
+    en: [
+      'When the school letter came, you read it twice, then turned the envelope over and started making a plan. I kept that envelope for a long time.',
+      'I used to slide a glass of water onto your desk and listen as you talked your way through the problem. One evening I heard you say the words I’d said to you so often: “Take your time. Show me where you got to.” You were saying them to a friend.',
+      'One evening you called, excited to tell me you’d finally found a way to explain that problem. I settled back into the cushions. “Go on,” I said. “I’m listening.”',
+      'When you brought home your certificate, I set it where the afternoon light falls. I remembered the little desk, the eraser crumbs, and how often you bent over the page for one more try. All those ordinary evenings had brought you here.',
+      '“Oh… I feel a little dizzy.”',
+      'I lost sight of you when your class stood up. Then your friends started cheering, and there you were, laughing in the middle of them.',
+      'The caps went up all at once. I’d meant to take a picture, but for a few seconds I just stood there and watched.',
+      'Much later, you sent me a picture from a room full of books. There was a notebook open beside you. I could still recognize your handwriting from across the page.',
+      'What you do next', 'Pause montage', 'Play montage',
+    ],
+    'zh-CN': [
+      '录取信寄来的那天，你读了两遍，翻过信封，就在背面列起了计划。那个信封，我后来留了好多年。',
+      '备考的时候，我常把水杯悄悄往你手边推。那晚经过门口，我听见你对同学说了一句我常跟你说的话：「慢慢来。你先讲讲，做到哪儿了？」我端着杯子，在门外站了好一会儿。',
+      '有一晚，你打电话来，兴冲冲地告诉我，终于知道该怎么把那道题讲给别人听了。我往靠垫里坐了坐，把手机贴近一些。「你讲吧，妈妈听着呢。」',
+      '你把毕业证书带回家那年，我把它摆在午后有光的地方。我想起那张小书桌，想起擦下来的橡皮屑，还有你每次低下头说的那句「我再试一次」。那么多平常的日子，原来都走到了这里。',
+      '「哎……我有点头晕。」',
+      '毕业那天，校长念完致辞，请你们全班起立。礼堂里都是掌声，你还是一下子听出了朋友们的欢呼。',
+      '帽子一齐飞了起来。你抬起头，想起那些以为自己走得太慢的日子。原来每一步都算数。',
+      '再后来，你在一间藏书室里抽出一本书。书里又有你没见过的问题。你翻开本子，像从前一样，给它留出一行。',
+      '后来，你走上的路', '暂停回放', '继续回放',
+    ],
+    'zh-TW': [
+      '錄取信寄來那天，你讀了兩遍，翻過信封，就在背面列起計畫。那個信封，我後來留了好多年。',
+      '備考時，我常把水杯悄悄推到你手邊。那晚經過門口，我聽見你對同學說了一句我常跟你說的話：「慢慢來。你先說說，做到哪一步了？」我端著杯子，在門外站了好一會兒。',
+      '有一晚，你打電話來，興沖沖地告訴我，終於知道怎麼把那道題講給別人聽了。我往靠墊裡坐了坐，把手機貼近一些。「你講吧，媽媽聽著呢。」',
+      '你把畢業證書帶回家那年，我把它擺在午後有光的地方。我想起小書桌上的橡皮屑，還有你低頭說的那句「我再試一次」。這麼多平常的日子，原來都走到了這裡。',
+      '「唉……我有點頭暈。」',
+      '畢業那天，校長念完致詞，請你們全班起立。禮堂裡都是掌聲，你還是一下就聽出了朋友們的歡呼。',
+      '帽子一起飛了起來。你抬起頭，想起那些以為自己走得太慢的日子。原來每一步都算數。',
+      '再後來，你在一間藏書室裡抽出一本書。又遇到了你沒見過的問題。你翻開本子，像從前一樣，給它留出一行。',
+      '後來，你走上的路', '暫停回放', '繼續回放',
+    ],
+    fr: ['Tu as lu la lettre d’admission deux fois, puis tu as fait un plan au dos de l’enveloppe. Je l’ai gardée longtemps.', 'Je posais un verre près de toi. Un soir, je t’ai entendu dire à un ami ce que je te répétais : « Prends ton temps. Montre-moi où tu en es. »', 'Un soir, tu m’as appelé avec enthousiasme pour me dire que tu savais enfin expliquer ce problème à quelqu’un. « Continue », ai-je dit. « Je t’écoute. »', 'J’ai posé ton diplôme dans la lumière de l’après-midi. J’ai revu ta petite table, les miettes de gomme et tous ces soirs où tu faisais un nouvel essai.', '« Oh… j’ai un peu la tête qui tourne. »', 'La direction invite ta promotion à se lever. Au milieu des applaudissements, tu reconnais tes amis.', 'Les toques s’envolent. Tant de jours ordinaires t’ont mené jusqu’ici.', 'Dans une salle pleine de livres, tu ouvres ton cahier et fais de la place pour la prochaine question.', 'La suite de ton parcours', 'Mettre en pause', 'Reprendre'],
+    es: ['Leíste dos veces la carta de admisión y escribiste un plan detrás del sobre. Lo guardé mucho tiempo.', 'Te dejaba un vaso de agua. Una noche te oí decirle a un amigo lo que yo te decía: «Sin prisa. Enséñame hasta dónde llegaste».', 'Una noche me llamaste con entusiasmo para contarme que por fin sabías explicarle aquel problema a otra persona. «Sigue. Te escucho.»', 'Dejé tu diploma donde daba la luz de la tarde. Recordé tu escritorio, las migas de goma y todas las veces que lo intentaste una vez más.', '«Ay… me estoy mareando un poco.»', 'La dirección pide a tu promoción que se ponga de pie. Entre los aplausos, reconoces las voces de tus amigos.', 'Los birretes vuelan. Cada día ordinario te trajo hasta aquí.', 'En una sala llena de libros abres tu cuaderno y dejas sitio para la próxima pregunta.', 'El camino que tomaste', 'Pausar', 'Reanudar'],
+    de: ['Du hast die Zusage zweimal gelesen und deinen Plan auf den Umschlag geschrieben. Ich habe den Umschlag lange aufgehoben.', 'Ich stellte dir ein Glas Wasser hin. Eines Abends sagtest du zu einem Freund, was ich dir immer sagte: „Lass dir Zeit. Zeig mir, wie weit du bist.“', 'Eines Abends riefst du mich ganz aufgeregt an und erzähltest, du könntest die Aufgabe endlich jemandem erklären. „Erzähl weiter. Ich höre zu.“', 'Ich stellte dein Zeugnis ins Nachmittagslicht. Ich dachte an deinen kleinen Tisch und an all die Abende, an denen du es noch einmal versucht hattest.', '„Oh … mir ist etwas schwindlig.“', 'Die Schulleitung bittet euren Jahrgang aufzustehen. Im Applaus erkennst du die Stimmen deiner Freunde.', 'Die Hüte fliegen. All die gewöhnlichen Tage haben dich hierhergebracht.', 'In einem Raum voller Bücher lässt du in deinem Heft Platz für die nächste Frage.', 'Dein weiterer Weg', 'Pausieren', 'Fortsetzen'],
+    'pt-BR': ['Você leu a carta duas vezes e fez um plano no verso do envelope. Guardei o envelope por muito tempo.', 'Eu deixava um copo ao seu lado. Uma noite ouvi você repetir para alguém o que eu dizia: “Com calma. Me mostre até onde chegou.”', 'Uma noite você ligou, feliz por finalmente ter encontrado um jeito de explicar o problema a alguém. “Pode falar. Estou ouvindo.”', 'Coloquei seu diploma na luz da tarde. Lembrei da mesinha, das migalhas de borracha e das noites em que você tentava mais uma vez.', '“Ah… estou um pouco tonta.”', 'A direção pede que a turma se levante. Entre os aplausos, você reconhece as vozes dos amigos.', 'Os capelos voam. Todos aqueles dias comuns trouxeram você até aqui.', 'Numa sala cheia de livros, você abre o caderno e deixa espaço para a próxima pergunta.', 'O caminho que você seguiu', 'Pausar', 'Continuar'],
+    ja: ['合格通知を二度読んで、封筒の裏に予定を書き始めたね。あの封筒は長いこと取っておいたよ。', '机のそばにそっと水を置いたね。ある晩、私がいつも言っていた言葉を、あなたが友だちにかけているのを聞いた。「ゆっくりでいいよ。どこまでできた？」', 'ある晩、あの問題を人に説明できそうだと、弾んだ声で電話をくれたね。受話器を耳に寄せた。「聞いているよ。話してごらん。」', '卒業証書を午後の光が差す場所に置いた。小さな机と、消しゴムのかすと、もう一度と机に向かうあなたを思い出した。', '「あら……少しめまいがするわ。」', '卒業の日。校長先生が皆に起立を促す。拍手の中でも友だちの歓声はすぐに分かった。', '帽子が一斉に空へ舞う。ありふれた毎日がここまで連れてきてくれた。', 'やがて本に囲まれた部屋で、次の疑問のためにノートに一行空ける。', 'その後に進んだ道', '一時停止', '再生'],
+    ko: ['합격 편지를 두 번 읽고 봉투 뒷면에 계획을 적었지. 난 그 봉투를 오래 간직했단다.', '책상에 물을 놓아 주곤 했지. 어느 날은 내가 하던 말을 네가 친구에게 하더구나. “천천히 해. 어디까지 풀었는지 보여 줘.”', '어느 날 네가 들뜬 목소리로 전화했지. 이제 그 문제를 다른 사람에게 설명할 수 있겠다고. “계속 말해. 엄마 듣고 있어.”', '졸업장을 오후 햇빛이 드는 곳에 놓았어. 작은 책상, 지우개 가루, 다시 해 보겠다고 고개를 숙이던 네가 떠올랐지.', '“아… 조금 어지럽구나.”', '교장 선생님이 졸업생에게 일어나라고 한다. 박수 사이로 친구들의 환호가 들린다.', '학사모가 날아오른다. 평범한 날들이 모두 여기까지 널 데려왔다.', '책이 가득한 방에서 공책을 펴고 다음 질문을 위해 한 줄을 남긴다.', '그 뒤에 걸어간 길', '일시 정지', '재생'],
+    hi: ['तुमने दाख़िले का पत्र दो बार पढ़ा और लिफ़ाफ़े पर योजना लिखने लगे। मैंने उसे बहुत साल सँभालकर रखा।', 'मैं तुम्हारे पास पानी रख देती थी। एक रात मैंने तुम्हें दोस्त से वही कहते सुना जो मैं कहती थी: “आराम से। दिखाओ कहाँ तक पहुँचे।”', 'एक शाम तुमने बड़े उत्साह से फ़ोन किया और कहा, अब वह सवाल किसी और को समझा सकते हो। “बोलो। माँ सुन रही है।”', 'मैंने तुम्हारा प्रमाणपत्र दोपहर की रोशनी में रखा। छोटी मेज़, रबर की किरचें और तुम्हारा फिर कोशिश करना, सब याद आया।', '“आह… थोड़ा चक्कर आ रहा है।”', 'प्रधानाचार्य तुम्हारी कक्षा को खड़ा होने को कहते हैं। तालियों के बीच दोस्तों की आवाज़ पहचान लेते हो।', 'टोपियाँ हवा में उड़ती हैं। इतने साधारण दिन तुम्हें यहाँ तक लाए।', 'किताबों से भरे कमरे में कॉपी खोलकर अगले सवाल के लिए जगह छोड़ते हो।', 'इसके बाद का रास्ता', 'रोकें', 'चलाएँ'],
+    ar: ['قرأت رسالة القبول مرتين، ثم كتبت خطتك على ظهر الظرف. احتفظت به لسنوات.', 'كنت أضع كوب الماء بجوارك. وفي ليلة سمعتك تقول لصديق ما اعتدت أن أقوله لك: «خذ وقتك. أرني أين وصلت».', 'ذات مساء اتصلت بي بحماس وقلت إنك وجدت أخيرًا طريقة لشرح تلك المسألة لغيرك. «تابع، أنا أسمعك».', 'وضعت شهادتك حيث يصل ضوء العصر. تذكرت مكتبك الصغير وفتات الممحاة وكل ليلة حاولت فيها مرة أخرى.', '«آه… أشعر بدوار قليلًا».', 'يدعو مدير المدرسة دفعتك للوقوف. وسط التصفيق، تميز أصوات أصدقائك.', 'تطير قبعات التخرج. كل تلك الأيام العادية أوصلتك إلى هنا.', 'في غرفة مليئة بالكتب تفتح دفترك وتترك سطرًا للسؤال المقبل.', 'الطريق الذي سلكته لاحقًا', 'إيقاف مؤقت', 'متابعة العرض'],
+  },
+);

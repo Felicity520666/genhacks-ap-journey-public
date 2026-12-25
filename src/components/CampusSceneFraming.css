@@ -1,0 +1,126 @@
+/* The backdrop covers the viewport while controls scroll on their own. */
+.campus-explore--room.campus-explore--workshop .campus-explore__scene {
+  grid-template-columns: minmax(0, 1fr) minmax(20rem, 42%);
+}
+.campus-explore--workshop .courtyard-destination-picker {
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .55rem;
+}
+.campus-explore--workshop .courtyard-destination-picker select { width: 100%; min-width: 0; }
+.campus-explore--workshop .room-sequence { padding: .65rem; }
+.campus-explore--workshop .room-sequence__steps img { height: clamp(2.4rem, 5vw, 4rem); }
+
+.campus-explore--fitness-room .fitness-room__view { overflow: hidden; }
+.campus-explore--fitness-room .fitness-room__view > svg { border-radius: 0; }
+@media (min-width: 761px) {
+  .campus-explore--room.campus-explore--fitness-room .fitness-room__view {
+    position: fixed;
+    z-index: -1;
+    left: 50%;
+    top: 50%;
+    width: max(100vw, 177.667dvh);
+    height: max(100dvh, 56.286vw);
+    translate: -50% -50%;
+    border-radius: 0;
+    pointer-events: none;
+  }
+  .campus-explore--fitness-room .fitness-hotspot { pointer-events: auto; }
+}
+
+.campus-explore--rink .ice-rink-game > p {
+  width: fit-content;
+  max-width: 100%;
+  padding: .5rem .7rem;
+  border-radius: .55rem;
+  background: #173346e6;
+  color: #fffdf7;
+}
+.campus-explore--rink :is(.ice-rink-board--scenic, .ice-rink-scene) { border-radius: 0; }
+
+@media (min-width: 900px) and (min-aspect-ratio: 3 / 2) and (max-aspect-ratio: 21 / 10) {
+  .campus-explore--rink .ice-rink-board--scenic {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    pointer-events: none;
+    z-index: -1;
+  }
+  .campus-explore--rink .ice-rink-scene { display: none; }
+  .campus-explore--rink .rink-layout:not([data-rink-mode="target"]) .campus-explore__panel {
+    max-block-size: min(43dvh, 24rem);
+  }
+  .campus-explore--rink .ice-rink-directions {
+    position: fixed;
+    inset-inline-start: max(1rem, env(safe-area-inset-left));
+    inset-block-end: max(1rem, env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 760px) {
+  .campus-explore--room.campus-explore--workshop .campus-explore__scene {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .campus-explore--room.campus-explore--workshop .campus-grounded-room {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .campus-explore--workshop [data-stage-actor="player"] {
+    transform: translateX(318px);
+  }
+  .campus-explore--fitness-room .fitness-room__view { height: 100%; aspect-ratio: auto; }
+  .campus-explore--fitness-room .fitness-hotspot { display: none; }
+
+  .campus-explore--room.campus-explore--rink .rink-layout:not([data-rink-mode="target"]) {
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .campus-explore--room.campus-explore--rink .rink-layout:not([data-rink-mode="target"]) > .campus-explore__panel {
+    grid-row: 1;
+    max-block-size: 35dvh;
+  }
+  .campus-explore--room.campus-explore--rink .ice-rink-game { grid-row: 2; }
+  .campus-explore--rink .ice-rink-board--scenic {
+    position: fixed;
+    z-index: -1;
+    inset-inline: 0;
+    inset-block-end: 3.5rem;
+    width: 100%;
+    height: auto;
+    background: transparent;
+    pointer-events: none;
+  }
+  .campus-explore--rink .ice-rink-board--scenic > image { display: none; }
+  .campus-explore--rink .ice-rink-directions {
+    position: fixed;
+    inset-inline-start: 1rem;
+    inset-block-end: max(.65rem, env(safe-area-inset-bottom));
+  }
+  .campus-explore--rink .ice-rink-scene { display: none; }
+  .campus-explore--room.campus-explore--rink .rink-layout[data-rink-mode="target"] {
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .campus-explore--room.campus-explore--rink .rink-layout[data-rink-mode="target"] > .campus-explore__panel {
+    grid-row: 1;
+  }
+}
+
+.orientation-screen.orientation-framed.orientation-screen--transition > .orientation-framed__actor {
+  height: min(68dvh, 45rem);
+  margin-block-end: 4dvh;
+  translate: clamp(0px, 5vw, 5rem) 0;
+}
+.orientation-screen.orientation-framed.orientation-screen--transition[dir="rtl"] > .orientation-framed__actor {
+  translate: clamp(-5rem, -5vw, 0px) 0;
+}
+@media (max-width: 760px) {
+  .orientation-screen.orientation-framed.orientation-screen--transition > .orientation-framed__actor {
+    height: clamp(11rem, 39dvh, 19rem);
+    margin-block-end: 0;
+    translate: none;
+  }
+}

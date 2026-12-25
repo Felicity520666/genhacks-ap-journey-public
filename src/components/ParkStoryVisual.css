@@ -1,0 +1,86 @@
+.park-visual { position: absolute; inset: 0; pointer-events: none; }
+.park-landmarks {
+  position: fixed;
+  inset: 50% auto auto 50%;
+  width: max(100vw, calc(100dvh * 16 / 9));
+  max-width: none;
+  height: max(100dvh, calc(100vw * 9 / 16));
+  transform: translate(-50%, -50%);
+}
+/* These coordinates refer to the park painting's 16:9 image, including when it is cropped. */
+/* Keep all park NPCs in the painting's physical coordinate system.
+   The foreground characters always paint above the distant cast. */
+.story__stage:has(.park-visual) .character-stage { z-index: 2; }
+.park-landmarks, .park-stones { z-index: 3; }
+.park-cast-plane { z-index: 1; }
+/* The foreground Mina is moved away from the swings rather than covering them. */
+.story__stage:has(.park-visual) .stage-slot--left { left: 24% !important; }
+.park-seat {
+  position: absolute;
+  left: var(--seat-x);
+  top: var(--seat-y);
+  height: var(--seat-height);
+  transform: translate(-50%, calc(-1 * var(--pelvis-y)));
+}
+.park-seat img { display: block; height: 100%; width: auto; }
+/* The swing chains and chairs are painted into the background. Don't rotate
+   children independently from stationary chains; hips remain on each seat. */
+/* Both moving children use the same physical painting canvas; the SVG depth
+   mask traces the foreground foliage and trunk, not a full-height cutoff. */
+.park-cast-plane { overflow: visible; }
+.park-hand-glider { overflow: visible; z-index: 3; }
+.park-wind { position: absolute; left: 24%; top: 42%; width: 24%; height: 12%; }
+.park-wind i {
+  position: absolute;
+  left: calc(8% + var(--leaf) * 19%);
+  top: calc(12% + var(--leaf) * 18%);
+  width: 13px;
+  height: 6px;
+  border-radius: 90% 0 90% 0;
+  background: linear-gradient(165deg, #b49c3c, #647132);
+  box-shadow: inset 0 -1px 0 #526332;
+  animation: park-leaves 2.4s ease-in-out infinite;
+  animation-delay: calc(var(--leaf) * -.49s);
+}
+@keyframes park-leaves {
+  0% { translate: 50px -2px; rotate: -20deg; opacity: 0; }
+  25%, 72% { opacity: 1; }
+  54% { translate: -12px -16px; rotate: 115deg; }
+  100% { translate: -68px -8px; rotate: 160deg; opacity: 0; }
+}
+.park-stones { position: absolute; left: 50%; bottom: 9%; transform: translateX(-50%); }
+.park-stones {
+  display: flex;
+  gap: 4px;
+  align-items: end;
+  transform: translateX(-50%) rotate(-5deg);
+}
+.park-stones i {
+  width: clamp(24px, 3.2vw, 63px);
+  height: clamp(14px, 2vw, 33px);
+  border: 1px solid #a38a71;
+  border-radius: 18% 16% 22% 17%;
+  background: radial-gradient(at 35% 20%, #ead5b5, #bca889 80%);
+  box-shadow: 0 4px 2px #76664a60;
+}
+.park-stones img { width: clamp(33px, 4vw, 78px); margin-inline-start: 6px; filter: drop-shadow(1px 2px 1px #67584170); }
+
+.story__stage:has([data-park-beat="spot"]) .stage-slot--left { left: 24% !important; }
+.story__stage:has([data-park-beat="spot"]) .stage-slot--right { left: 76% !important; }
+.story__stage:has([data-park-beat="flatten"]) .stage-slot--left { left: 35% !important; }
+.story__stage:has([data-park-beat="flatten"]) .stage-slot--right { left: 57% !important; }
+@media (max-width: 700px) {
+  .park-wind { left: 43%; width: 15%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .park-wind i { animation: none !important; opacity: .65; }
+}
+@media (max-width: 700px) {
+  .story--park-reading .story__bg { background-position: 32% center; }
+  .park-landmarks {
+    left: calc(32% - max(100vw, calc(100dvh * 16 / 9)) * .32);
+    transform: translateY(-50%);
+  }
+  .story__stage:has(.park-visual) .stage-slot--left { left: 18% !important; }
+  .story__stage:has(.park-visual) .stage-slot--right { left: 81% !important; }
+}

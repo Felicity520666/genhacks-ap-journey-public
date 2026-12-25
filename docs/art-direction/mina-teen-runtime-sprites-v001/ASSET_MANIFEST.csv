@@ -1,0 +1,4 @@
+pose_key,identity_policy,age_stage,master_file,suggested_runtime_file,facing,intended_use
+listening,"preserve repository's existing Mina stable ID",teen,masters/npc_mina_teen_casual_face-right_listening_v001.png,char_npc_mina_teen_casual_face-right_listening_v001.webp,face-right,"ordinary dialogue; supportive relationship callback"
+explaining,"preserve repository's existing Mina stable ID",teen,masters/npc_mina_teen_casual_face-right_explaining_v001.png,char_npc_mina_teen_casual_face-right_explaining_v001.webp,face-right,"shared study; strategy comparison; tutoring"
+determined,"preserve repository's existing Mina stable ID",teen,masters/npc_mina_teen_casual_face-right_determined_v001.png,char_npc_mina_teen_casual_face-right_determined_v001.webp,face-right,"exam preparation; academic challenge; competition setup"

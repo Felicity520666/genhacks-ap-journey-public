@@ -1,0 +1,18 @@
+import { copyByLocale } from '../i18n/copy';
+
+export const SHOWCASE_EVIDENCE = copyByLocale(
+  ['piecewise', 'signedCaption', 'rehearsalPoints', 'showcasePoints', 'motionSummary'],
+  {
+    en: ['Velocity is linear between consecutive plotted points.', 'Area above the axis is positive. Area below it is negative.', 'The velocity graph passes through (0, 0), (1, 4), (2, 0), (3, −2), and (4, 0).', 'The velocity graph passes through (0, 0), (1, 3), (3, 3), (4, 0), (6, −2), and (8, 0).', 'Distance travelled: {distance} · Displacement: {displacement}'],
+    'zh-CN': ['相邻数据点之间的速度呈线性变化。', '横轴上方的面积为正，下方的面积为负。', '速度图像经过 (0, 0)、(1, 4)、(2, 0)、(3, −2) 和 (4, 0)。', '速度图像经过 (0, 0)、(1, 3)、(3, 3)、(4, 0)、(6, −2) 和 (8, 0)。', '行驶路程：{distance} · 位移：{displacement}'],
+    'zh-TW': ['相鄰資料點之間的速度呈線性變化。', '橫軸上方的面積為正，下方的面積為負。', '速度圖形經過 (0, 0)、(1, 4)、(2, 0)、(3, −2) 和 (4, 0)。', '速度圖形經過 (0, 0)、(1, 3)、(3, 3)、(4, 0)、(6, −2) 和 (8, 0)。', '行駛路程：{distance} · 位移：{displacement}'],
+    ja: ['隣り合う点の間では速度が直線的に変化します。', '横軸より上の面積は正、下の面積は負です。', '速度のグラフは (0, 0)、(1, 4)、(2, 0)、(3, −2)、(4, 0) を通ります。', '速度のグラフは (0, 0)、(1, 3)、(3, 3)、(4, 0)、(6, −2)、(8, 0) を通ります。', '道のり：{distance} · 変位：{displacement}'],
+    ko: ['이웃한 두 점 사이에서는 속도가 선형으로 변합니다.', '가로축 위 넓이는 양수이고 아래 넓이는 음수입니다.', '속도 그래프는 (0, 0), (1, 4), (2, 0), (3, −2), (4, 0)을 지납니다.', '속도 그래프는 (0, 0), (1, 3), (3, 3), (4, 0), (6, −2), (8, 0)을 지납니다.', '이동 거리: {distance} · 변위: {displacement}'],
+    ar: ['تتغيّر السرعة المتجهة خطيًا بين كل نقطتين متتاليتين.', 'المساحة فوق المحور موجبة، وتحته سالبة.', 'يمر منحنى السرعة بالنقاط \u2066(0, 0), (1, 4), (2, 0), (3, −2), (4, 0)\u2069.', 'يمر منحنى السرعة بالنقاط \u2066(0, 0), (1, 3), (3, 3), (4, 0), (6, −2), (8, 0)\u2069.', 'المسافة المقطوعة: \u2066{distance}\u2069 · الإزاحة: \u2066{displacement}\u2069'],
+    hi: ['लगातार दो बिंदुओं के बीच वेग रैखिक रूप से बदलता है।', 'अक्ष के ऊपर का क्षेत्रफल धनात्मक है और नीचे का ऋणात्मक।', 'वेग का ग्राफ़ (0, 0), (1, 4), (2, 0), (3, −2) और (4, 0) से गुज़रता है।', 'वेग का ग्राफ़ (0, 0), (1, 3), (3, 3), (4, 0), (6, −2) और (8, 0) से गुज़रता है।', 'तय दूरी: {distance} · विस्थापन: {displacement}'],
+    fr: ['La vitesse varie linéairement entre deux points consécutifs.', 'L’aire est positive au-dessus de l’axe et négative en dessous.', 'Le graphique de la vitesse passe par (0, 0), (1, 4), (2, 0), (3, −2) et (4, 0).', 'Le graphique de la vitesse passe par (0, 0), (1, 3), (3, 3), (4, 0), (6, −2) et (8, 0).', 'Distance parcourue : {distance} · Déplacement : {displacement}'],
+    de: ['Zwischen benachbarten Punkten ändert sich die Geschwindigkeit linear.', 'Oberhalb der Achse zählt die Fläche positiv, unterhalb negativ.', 'Der Geschwindigkeitsgraph verläuft durch (0, 0), (1, 4), (2, 0), (3, −2) und (4, 0).', 'Der Geschwindigkeitsgraph verläuft durch (0, 0), (1, 3), (3, 3), (4, 0), (6, −2) und (8, 0).', 'Zurückgelegte Strecke: {distance} · Ortsänderung: {displacement}'],
+    es: ['La velocidad varía linealmente entre dos puntos consecutivos.', 'El área por encima del eje es positiva y la de abajo es negativa.', 'La gráfica de velocidad pasa por (0, 0), (1, 4), (2, 0), (3, −2) y (4, 0).', 'La gráfica de velocidad pasa por (0, 0), (1, 3), (3, 3), (4, 0), (6, −2) y (8, 0).', 'Distancia recorrida: {distance} · Desplazamiento: {displacement}'],
+    'pt-BR': ['A velocidade varia de forma linear entre dois pontos consecutivos.', 'A área acima do eixo é positiva, e a de baixo é negativa.', 'O gráfico da velocidade passa por (0, 0), (1, 4), (2, 0), (3, −2) e (4, 0).', 'O gráfico da velocidade passa por (0, 0), (1, 3), (3, 3), (4, 0), (6, −2) e (8, 0).', 'Distância percorrida: {distance} · Deslocamento: {displacement}'],
+  },
+);

@@ -1,0 +1,16 @@
+.lang-select-wrap.app-language {
+  position: fixed;
+  top: max(.5rem, env(safe-area-inset-top));
+  right: max(.5rem, env(safe-area-inset-right));
+  z-index: 1200;
+  max-width: 9rem;
+}
+.app-language .lang-select { min-height: 44px; max-width: 100%; }
+.screen--story .story__topnav { padding-right: 9rem; }
+.player-guide.menu__panel { margin-top: 3.75rem; }
+@media (max-width: 600px) {
+  .screen--story .story__topnav {
+    padding-top: 3rem;
+    padding-right: .75rem;
+  }
+}

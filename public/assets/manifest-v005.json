@@ -1,0 +1,48 @@
+{
+  "version": "v005",
+  "title": "Character selection poses and responsive layout handoff",
+  "created": "2026-11-10",
+  "runtimeRoot": "/assets",
+  "assets": [
+    {
+      "id": "childF01.selection.frontPeace",
+      "path": "/assets/characters/child/f01/char_child_f01_front-peace-selection_v005.webp",
+      "master": "masters/characters/child/f01/char_child_f01_front-peace-selection_v005.png",
+      "width": 1024,
+      "height": 1536,
+      "alpha": true,
+      "use": "character creator only",
+      "sha256": "e7945066744d183ec241fd3cf663036be882beab207b5c8aef682582f732beef"
+    },
+    {
+      "id": "childF02.selection.frontJump",
+      "path": "/assets/characters/child/f02/char_child_f02_front-jump-selection_v005.webp",
+      "master": "masters/characters/child/f02/char_child_f02_front-jump-selection_v005.png",
+      "width": 1024,
+      "height": 1536,
+      "alpha": true,
+      "use": "character creator only",
+      "sha256": "1d3fe6d26c381867d4af278f30d679e66cab68855ce1341bf59a0172f6c8faee"
+    },
+    {
+      "id": "childM01.selection.frontConfident",
+      "path": "/assets/characters/child/m01/char_child_m01_front-confident-selection_v005.webp",
+      "master": "masters/characters/child/m01/char_child_m01_front-confident-selection_v005.png",
+      "width": 1024,
+      "height": 1536,
+      "alpha": true,
+      "use": "character creator only",
+      "sha256": "df78cebac4349a4fe5d0a31a398e2b820335e09271c5c1d5bec8313dd1a748cd"
+    },
+    {
+      "id": "childM02.selection.frontHandsOnHips",
+      "path": "/assets/characters/child/m02/char_child_m02_front-hands-on-hips-selection_v005.webp",
+      "master": "masters/characters/child/m02/char_child_m02_front-hands-on-hips-selection_v005.png",
+      "width": 1024,
+      "height": 1536,
+      "alpha": true,
+      "use": "character creator only",
+      "sha256": "2cd5701d1fea20054b50a068117a15e9f9ace98d89ae49b0cd0763fcd713ee46"
+    }
+  ]
+}

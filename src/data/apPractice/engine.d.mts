@@ -1,0 +1,12 @@
+export const bankVersion:string;
+export function questionForDisplay(id:string):any;
+export function gradeQuestion(id:string,response:any):any;
+export function newSession(ids:string[],mode?:'practice'|'checkpoint'):any;
+export function submitAnswer(session:any,id:string,answer:any):any;
+export function skipQuestion(session:any,id:string):any;
+export function finishSession(session:any):any;
+export function getReview(session:any,id:string):any;
+export function recordSelfReview(session:any,id:string,partId:string,met:boolean):any;
+export function checkpointQuestions():string[];
+export function summarizeSession(session:any):any;
+export function recommendFollowup(session:any,limit?:number):Array<{skill:string;questionId:string;match:'skill'|'unit'}>;

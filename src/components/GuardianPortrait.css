@@ -1,0 +1,27 @@
+.guardian-portrait {
+  display: inline-block;
+  flex: none;
+  width: var(--guardian-art-size, 3.25rem);
+  aspect-ratio: 1;
+  border-radius: var(--radius-md);
+  background: #f4eee3 url('/assets/characters/tutor-spirits/school-guardians.webp') no-repeat;
+  background-size: 300% 200%;
+}
+
+.guardian-portrait--sprig { background-position: 0 0; }
+.guardian-portrait--maple { background-position: 50% 0; }
+.guardian-portrait--sol { background-position: 100% 0; }
+.guardian-portrait--aster { background-position: 0 100%; }
+.guardian-portrait--vector { background-position: 50% 100%; }
+
+.guardian-cameo {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  padding: .65rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2);
+}
+
+.guardian-cameo strong { display: block; }

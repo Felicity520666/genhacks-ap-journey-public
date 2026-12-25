@@ -1,0 +1,4 @@
+character_id,pose_key,master_filename,runtime_filename
+hana-mori,explaining,npc_hana_mori_casual_explaining_v001.png,char_npc_hana_mori_casual_face-right_explaining_v001.webp
+hana-mori,celebrate,npc_hana_mori_casual_celebrate_v001.png,char_npc_hana_mori_casual_face-right_celebrate_v001.webp
+hana-mori,offer-pencil,npc_hana_mori_casual_offer-pencil_v001.png,char_npc_hana_mori_casual_face-right_offer-pencil_v001.webp

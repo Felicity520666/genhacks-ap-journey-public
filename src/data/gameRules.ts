@@ -1,0 +1,95 @@
+import type { LocaleCode } from '../i18n/types';
+
+export interface RuleSection { heading: string; body: string; }
+export interface GameRulesCopy { title: string; intro: string; sections: RuleSection[]; }
+
+export const GAME_RULES: Record<LocaleCode, GameRulesCopy> = {
+  en: { title: 'How to Play', intro: 'Build a life through choices, learning, and relationships.', sections: [
+    { heading: 'Your goal', body: 'Grow from childhood into high school, prepare for the entrance exam and AP Calculus AB, and reach an ending shaped by learning, wellbeing, and relationships.' },
+    { heading: 'Choices matter', body: 'Choices can affect academic growth, confidence and energy when available, friendships such as your bond with Mina, opportunities, school eligibility, and later scenes.' },
+    { heading: 'Study challenges', body: 'Short, original math activities give feedback and may be retried. This prototype is not official College Board material.' },
+    { heading: 'Balance', body: 'Studying constantly is not automatically the only right path. Rest, exploration, and friendships can matter too.' },
+    { heading: 'Saving', body: 'Progress autosaves locally on this device. Continue resumes your saved story node.' },
+    { heading: 'Current prototype', body: 'You can create a character, play the childhood story, explore future schools, read these rules, and complete Rate Detective. AI tutoring is not available.' },
+  ]},
+  es: { title: 'Cómo jugar', intro: 'Construye una vida mediante decisiones, aprendizaje y relaciones.', sections: [
+    { heading: 'Tu objetivo', body: 'Crece desde la infancia hasta la secundaria, prepárate para el examen de ingreso y Cálculo AP AB, y alcanza un final marcado por el aprendizaje, el bienestar y las relaciones.' },
+    { heading: 'Tus decisiones importan', body: 'Las decisiones pueden afectar el progreso académico, la confianza y la energía cuando existan, amistades como la de Mina, oportunidades, acceso a escuelas y escenas posteriores.' },
+    { heading: 'Retos de estudio', body: 'Las actividades matemáticas breves y originales ofrecen comentarios y se pueden reintentar. Este prototipo no es material oficial de College Board.' },
+    { heading: 'Equilibrio', body: 'Estudiar sin parar no es siempre la única opción correcta. Descansar, explorar y cuidar las amistades también importa.' },
+    { heading: 'Guardado', body: 'El progreso se guarda automáticamente en este dispositivo. Continuar retoma el nodo guardado.' },
+    { heading: 'Prototipo actual', body: 'Puedes crear un personaje, jugar la historia infantil, explorar escuelas futuras, leer las reglas y completar Detective de tasas. No hay tutoría con IA.' },
+  ]},
+  fr: { title: 'Comment jouer', intro: 'Construis ta vie par tes choix, tes apprentissages et tes relations.', sections: [
+    { heading: 'Ton objectif', body: 'Grandis de l’enfance au lycée, prépare l’examen d’entrée et le calcul AP AB, puis atteins une fin façonnée par les apprentissages, le bien-être et les relations.' },
+    { heading: 'Tes choix comptent', body: 'Ils peuvent influencer les progrès scolaires, la confiance et l’énergie lorsqu’elles existent, les amitiés comme celle de Mina, les occasions, l’accès aux écoles et les scènes futures.' },
+    { heading: 'Défis d’étude', body: 'De courtes activités de maths originales donnent un retour et peuvent être retentées. Ce prototype n’est pas un contenu officiel du College Board.' },
+    { heading: 'Équilibre', body: 'Étudier sans arrêt n’est pas forcément la seule bonne voie. Le repos, l’exploration et les amitiés comptent aussi.' },
+    { heading: 'Sauvegarde', body: 'La progression est sauvegardée automatiquement sur cet appareil. Continuer reprend au passage enregistré.' },
+    { heading: 'Prototype actuel', body: 'Tu peux créer un personnage, jouer l’histoire d’enfance, découvrir les futures écoles, lire les règles et terminer Détective des taux. Aucun tutorat par IA.' },
+  ]},
+  de: { title: 'Spielanleitung', intro: 'Gestalte dein Leben durch Entscheidungen, Lernen und Beziehungen.', sections: [
+    { heading: 'Dein Ziel', body: 'Wachse von der Kindheit bis zur Oberstufe, bereite dich auf Aufnahmeprüfung und AP Calculus AB vor und erreiche ein Ende, das von Lernen, Wohlbefinden und Beziehungen geprägt ist.' },
+    { heading: 'Entscheidungen zählen', body: 'Sie können Lernfortschritt, Selbstvertrauen und Energie, Freundschaften wie die mit Mina, Chancen, Schulzugang und spätere Szenen beeinflussen.' },
+    { heading: 'Lernaufgaben', body: 'Kurze, eigene Matheaufgaben geben Rückmeldung und dürfen wiederholt werden. Dieser Prototyp ist kein offizielles Material des College Board.' },
+    { heading: 'Balance', body: 'Ständiges Lernen ist nicht automatisch der einzig richtige Weg. Erholung, Entdecken und Freundschaften sind ebenfalls wichtig.' },
+    { heading: 'Speichern', body: 'Der Fortschritt wird lokal auf diesem Gerät gespeichert. Fortsetzen lädt den gespeicherten Handlungspunkt.' },
+    { heading: 'Aktueller Umfang', body: 'Du kannst eine Figur erstellen, die Kindheitsgeschichte spielen, Schulen ansehen, Regeln lesen und den Raten-Detektiv abschließen. KI-Nachhilfe ist nicht verfügbar.' },
+  ]},
+  'pt-BR': { title: 'Como jogar', intro: 'Construa uma vida por meio de escolhas, aprendizado e relações.', sections: [
+    { heading: 'Seu objetivo', body: 'Cresça da infância ao ensino médio, prepare-se para a prova de admissão e o Cálculo AP AB e alcance um final moldado por aprendizado, bem-estar e relações.' },
+    { heading: 'Escolhas importam', body: 'Elas podem afetar crescimento acadêmico, confiança e energia quando existirem, amizades como a de Mina, oportunidades, acesso a escolas e cenas futuras.' },
+    { heading: 'Desafios de estudo', body: 'Atividades matemáticas curtas e originais dão feedback e podem ser refeitas. Este protótipo não é material oficial do College Board.' },
+    { heading: 'Equilíbrio', body: 'Estudar o tempo todo não é automaticamente o único caminho certo. Descanso, exploração e amizades também importam.' },
+    { heading: 'Salvamento', body: 'O progresso é salvo automaticamente neste dispositivo. Continuar retoma o ponto salvo.' },
+    { heading: 'Protótipo atual', body: 'Você pode criar um personagem, jogar a história infantil, explorar escolas futuras, ler as regras e concluir Detetive de Taxas. Não há tutoria por IA.' },
+  ]},
+  hi: { title: 'कैसे खेलें', intro: 'चुनावों, सीखने और रिश्तों से अपना जीवन बनाएँ।', sections: [
+    { heading: 'आपका लक्ष्य', body: 'बचपन से हाई स्कूल तक बढ़ें, प्रवेश परीक्षा और AP Calculus AB की तैयारी करें, और सीखने, खुशहाली व रिश्तों से बना अंत पाएँ।' },
+    { heading: 'चुनाव मायने रखते हैं', body: 'चुनाव पढ़ाई की प्रगति, उपलब्ध होने पर आत्मविश्वास व ऊर्जा, मीना जैसी दोस्ती, अवसर, स्कूल पात्रता और आगे के दृश्यों को प्रभावित कर सकते हैं।' },
+    { heading: 'अध्ययन चुनौतियाँ', body: 'छोटी मौलिक गणित गतिविधियाँ प्रतिक्रिया देती हैं और दोबारा की जा सकती हैं। यह प्रोटोटाइप College Board की आधिकारिक सामग्री नहीं है।' },
+    { heading: 'संतुलन', body: 'लगातार पढ़ना ही हमेशा सही रास्ता नहीं है। आराम, खोज और दोस्तियाँ भी महत्वपूर्ण हैं।' },
+    { heading: 'सेव करना', body: 'प्रगति इस डिवाइस पर अपने आप स्थानीय रूप से सेव होती है। जारी रखें से सेव किया गया भाग खुलता है।' },
+    { heading: 'मौजूदा प्रोटोटाइप', body: 'आप पात्र बना सकते हैं, बचपन की कहानी खेल सकते हैं, भावी स्कूल देख सकते हैं, नियम पढ़ सकते हैं और रेट डिटेक्टिव पूरा कर सकते हैं। AI ट्यूटर उपलब्ध नहीं है।' },
+  ]},
+  ko: { title: '게임 방법', intro: '선택과 배움, 관계를 통해 삶을 만들어 가세요.', sections: [
+    { heading: '목표', body: '어린 시절부터 고등학교까지 성장하며 입학시험과 AP Calculus AB를 준비하고, 학습·행복·관계가 빚어낸 결말에 도달하세요.' },
+    { heading: '선택의 영향', body: '선택은 학업 성장, 제공되는 자신감과 에너지, 미나와의 우정, 기회, 학교 자격, 이후 장면에 영향을 줄 수 있습니다.' },
+    { heading: '학습 도전', body: '짧고 독창적인 수학 활동은 피드백을 제공하며 다시 시도할 수 있습니다. 이 프로토타입은 College Board 공식 자료가 아닙니다.' },
+    { heading: '균형', body: '계속 공부하는 것만이 정답은 아닙니다. 휴식, 탐험, 우정도 의미가 있습니다.' },
+    { heading: '저장', body: '진행 상황은 이 기기에 자동 저장됩니다. 계속하기는 저장된 이야기 지점에서 시작합니다.' },
+    { heading: '현재 범위', body: '캐릭터 생성, 어린 시절 이야기, 미래 학교, 규칙, 변화율 탐정을 플레이할 수 있습니다. AI 튜터링은 제공되지 않습니다.' },
+  ]},
+  ja: { title: '遊び方', intro: '選択、学び、人間関係を通して人生を築きましょう。', sections: [
+    { heading: '目標', body: '子ども時代から高校まで成長し、入学試験と AP Calculus AB に備え、学び・心の健康・人間関係で形作られる結末を目指します。' },
+    { heading: '選択の影響', body: '選択は学力、用意されている自信や活力、ミナとの友情、機会、入学資格、後の場面に影響します。' },
+    { heading: '学習チャレンジ', body: '短いオリジナル数学問題には解説があり、再挑戦できます。このプロトタイプは College Board の公式教材ではありません。' },
+    { heading: 'バランス', body: '勉強し続けることだけが正解とは限りません。休息、探索、友情にも意味があります。' },
+    { heading: 'セーブ', body: '進行状況はこの端末に自動保存され、「続きから」で保存地点に戻ります。' },
+    { heading: '現在の範囲', body: 'キャラクター作成、子ども時代の物語、未来の学校、ルール、変化率探偵を遊べます。AI 指導はありません。' },
+  ]},
+  'zh-CN': { title: '玩法说明', intro: '通过选择、学习和人际关系塑造人生。', sections: [
+    { heading: '你的目标', body: '从童年成长到高中，为入学考试和 AP Calculus AB 做准备，并走向由学习、身心健康和人际关系共同塑造的结局。' },
+    { heading: '选择很重要', body: '选择会影响学业成长、已有的信心与精力、与米娜的友谊、机会、学校资格和之后的剧情。' },
+    { heading: '学习挑战', body: '简短的原创数学活动会提供反馈，并允许重试。本原型不是 College Board 官方材料。' },
+    { heading: '保持平衡', body: '不停学习并不总是唯一正确的道路。休息、探索和友谊同样有意义。' },
+    { heading: '保存', body: '进度会自动保存在本设备。“继续”会回到已保存的剧情节点。' },
+    { heading: '当前原型', body: '目前可创建角色、体验童年剧情、查看未来学校、阅读规则并完成“变化率侦探”。暂不提供 AI 辅导。' },
+  ]},
+  'zh-TW': { title: '玩法說明', intro: '透過選擇、學習與人際關係塑造人生。', sections: [
+    { heading: '你的目標', body: '從童年成長到高中，準備入學考試與 AP Calculus AB，並走向由學習、身心健康和人際關係共同塑造的結局。' },
+    { heading: '選擇很重要', body: '選擇會影響學業成長、已有的信心與精力、與米娜的友誼、機會、學校資格及後續劇情。' },
+    { heading: '學習挑戰', body: '簡短的原創數學活動會提供回饋，也可重試。本原型不是 College Board 官方教材。' },
+    { heading: '保持平衡', body: '不停學習不一定是唯一正確的道路。休息、探索與友誼同樣重要。' },
+    { heading: '儲存', body: '進度會自動儲存在本裝置。「繼續」會回到已儲存的劇情節點。' },
+    { heading: '目前原型', body: '目前可建立角色、體驗童年劇情、查看未來學校、閱讀規則並完成「變化率偵探」。暫不提供 AI 輔導。' },
+  ]},
+  ar: { title: 'طريقة اللعب', intro: 'ابنِ حياتك من خلال الاختيارات والتعلّم والعلاقات.', sections: [
+    { heading: 'هدفك', body: 'تقدّم من الطفولة إلى المرحلة الثانوية، واستعد لاختبار القبول وAP Calculus AB، واصل إلى نهاية تصوغها المعرفة والعافية والعلاقات.' },
+    { heading: 'الاختيارات مؤثرة', body: 'قد تؤثر الاختيارات في التقدم الدراسي والثقة والطاقة عند توفرهما، وصداقات مثل علاقتك بمينا، والفرص، وأهلية المدارس، والمشاهد اللاحقة.' },
+    { heading: 'تحديات الدراسة', body: 'تقدم أنشطة رياضية قصيرة وأصلية ملاحظات ويمكن إعادتها. هذا النموذج ليس مادة رسمية من College Board.' },
+    { heading: 'التوازن', body: 'ليست الدراسة المستمرة الطريق الصحيح الوحيد دائمًا؛ فالراحة والاستكشاف والصداقات مهمة أيضًا.' },
+    { heading: 'الحفظ', body: 'يُحفظ التقدم تلقائيًا على هذا الجهاز. يعيدك «متابعة» إلى عقدة القصة المحفوظة.' },
+    { heading: 'نطاق النموذج الحالي', body: 'يمكنك إنشاء شخصية ولعب قصة الطفولة واستعراض المدارس وقراءة القواعد وإكمال «محقق معدل التغير». لا تتوفر دروس بالذكاء الاصطناعي.' },
+  ]},
+};

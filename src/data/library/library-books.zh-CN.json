@@ -1,0 +1,119 @@
+[
+  {
+    "id": "ap-ab-course-map",
+    "title": "College Board · AP 微积分 AB 课程地图",
+    "publisher": "College Board",
+    "topics": [
+      "course-map"
+    ],
+    "summary": "在官方课程页了解各单元如何衔接，再挑一个主题复习。",
+    "studyNote": "如果会求导，却不太会解释导数在题目里代表什么，可以从导数的应用开始复习。",
+    "links": [
+      {
+        "label": "打开官方课程与大纲",
+        "url": "https://apcentral.collegeboard.org/courses/ap-calculus-ab"
+      }
+    ]
+  },
+  {
+    "id": "ap-ab-frq-archive",
+    "title": "College Board · 历年公开简答题",
+    "publisher": "College Board",
+    "topics": [
+      "exam-practice",
+      "free-response"
+    ],
+    "summary": "在 AP Central 查找公开的简答题、评分标准和可用的学生答卷样例。",
+    "studyNote": "先独立做一道，把列式和理由写完，再对照评分标准。",
+    "links": [
+      {
+        "label": "查看历年公开简答题",
+        "url": "https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions"
+      }
+    ]
+  },
+  {
+    "id": "ap-ab-2025-frq-workbook",
+    "title": "2025 年真题练习册 · 变化率、面积与体积",
+    "publisher": "College Board",
+    "topics": [
+      "derivatives",
+      "integrals",
+      "free-response"
+    ],
+    "summary": "第 1 题用模型描述入侵植物的扩散，比较不同的变化率。第 2 题从两条曲线围成的区域出发，求面积并列出体积的积分式。",
+    "studyNote": "做第 1 题前先写清楚要求的量。做第 2 题时先画出一个截面，标出它的尺寸，再列积分式。",
+    "links": [
+      {
+        "label": "打开 2025 年官方真题",
+        "url": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-calculus-ab.pdf"
+      },
+      {
+        "label": "打开 2025 年官方评分标准",
+        "url": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-calculus-ab.pdf"
+      },
+      {
+        "label": "看第 1 题学生答卷样例",
+        "url": "https://apcentral.collegeboard.org/media/pdf/ap25-apc-calculus-ab-q1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "openstax-calculus",
+    "title": "OpenStax · 极限与微积分基本定理",
+    "publisher": "OpenStax",
+    "topics": [
+      "limits",
+      "integrals"
+    ],
+    "summary": "从教材的两个部分入手，理解极限，以及导数和定积分之间的联系。",
+    "studyNote": "把两种用途区分开：对累积函数求导，以及用原函数算定积分。",
+    "links": [
+      {
+        "label": "读极限章节",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/2-introduction"
+      },
+      {
+        "label": "读微积分基本定理",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus"
+      }
+    ]
+  },
+  {
+    "id": "khan-ap-ab",
+    "title": "Khan Academy · AP 微积分 AB",
+    "publisher": "Khan Academy",
+    "topics": [
+      "limits",
+      "derivatives",
+      "integrals",
+      "differential-equations"
+    ],
+    "summary": "按单元复习。从极限到积分的应用，都能找到讲解和练习。",
+    "studyNote": "遇到不熟悉的主题，先看一节讲解并做配套练习，再做综合题。",
+    "links": [
+      {
+        "label": "打开 AP 微积分 AB 课程",
+        "url": "https://www.khanacademy.org/math/ap-calculus-ab"
+      }
+    ]
+  },
+  {
+    "id": "lamar-calc-i-practice",
+    "title": "Paul’s Online Math Notes · 微积分 I 专题练习",
+    "publisher": "Lamar University",
+    "topics": [
+      "limits",
+      "derivatives",
+      "integrals"
+    ],
+    "summary": "按主题选题。各题对应的练习页面可以查看解题过程。",
+    "studyNote": "先把自己的第一步写下来，再看看参考解法是怎么开始的。",
+    "links": [
+      {
+        "label": "查看微积分 I 练习",
+        "url": "https://tutorial.math.lamar.edu/Problems/CalcI/CalcI.aspx"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1691 @@
+{
+  "version": 3,
+  "assets": [
+    {
+      "path": "public/assets/characters/teen/char_teen_f01_casual_face-left_listening_v001.webp",
+      "sha256": "4c61bf3a55b5bf14214abfab99d41bebdf74c4b4d5b7e9742b671528c77f90fe",
+      "bytes": 128962,
+      "width": 191,
+      "height": 690,
+      "policy": "missing-only",
+      "source": "canonical original daily (F02 high-resolution recovered original; others original actor archive)"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-original-dye.webp",
+      "sha256": "1cac12517a34726544724288183a7533f1acb112d3dc34e8a8e55c1b4a57a3cd",
+      "bytes": 49032,
+      "width": 191,
+      "height": 690,
+      "policy": "add-only",
+      "source": "original complete actor with its registered mask"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-original-mask.png",
+      "sha256": "74896b3fdc93a478074b282cd0f35974d52dd7eb61c48c1adf9ed5a567ee6d52",
+      "bytes": 11613,
+      "width": 191,
+      "height": 690,
+      "policy": "add-only",
+      "source": "alpha from the original exact hair tint layer"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_f01_uniform_qinghe_face-left_listening_v001.webp",
+      "sha256": "d7edf5e74ddffa34d8cf2e99ec28f0ba35338562e08ed80d958678ca6c16dc9c",
+      "bytes": 483268,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_f01_uniform_maplewood_face-left_listening_v001.webp",
+      "sha256": "66da4322a03562c2987cc5b5a410d7c866edc68a2addd7d082fec1b1fbea0b93",
+      "bytes": 507464,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_f01_uniform_dawnbridge_face-left_listening_v001.webp",
+      "sha256": "8e0e4b050930a64ea2f866e5fd8b72c529b0e28bc81f07220417ddf9a4669933",
+      "bytes": 520556,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_f01_uniform_asterwave_face-left_listening_v001.webp",
+      "sha256": "c96fa882e36e89eea06ff79c69004e8fe494338a33aa8098d8691ba6a5d3749e",
+      "bytes": 502322,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_f01_uniform_meridian_face-left_listening_v001.webp",
+      "sha256": "41d3393996056426ad83b5908d095d8bf73cb6fec6c15bf89fd6ff2039ce016d",
+      "bytes": 489308,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/prom/char_teen_f01_prom_classic_face-right_listening_v001.webp",
+      "sha256": "40b8f396aef8f885c1602301ddd679125de9b9fb441e605778198adc221056bc",
+      "bytes": 535030,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "original story prom complete transparent runtime candidate"
+    },
+    {
+      "path": "public/assets/characters/teen/prom/char_teen_f01_prom_modern_face-right_listening_v001.webp",
+      "sha256": "457eb76d90d6ca12d1ec58422f0661d7eee60a7e86d20f6f2d40b3a5e39e46d5",
+      "bytes": 461024,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "original story prom complete transparent runtime candidate"
+    },
+    {
+      "path": "public/assets/characters/teen/char_teen_f02_casual_face-left_listening_v001.webp",
+      "sha256": "5b22d1e5a32461c78de9dac66b0cf0cf5d1eebc052e335c2e1284e2fa9d454d6",
+      "bytes": 641528,
+      "width": 731,
+      "height": 1530,
+      "policy": "missing-only",
+      "source": "canonical original daily (F02 high-resolution recovered original; others original actor archive)"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f02/default-original-dye.webp",
+      "sha256": "02064de6df2c935711d2368d983f94a31f06e80509bc395bac0e4f0113b0ccab",
+      "bytes": 52368,
+      "width": 329,
+      "height": 690,
+      "policy": "add-only",
+      "source": "original complete actor with its registered mask"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f02/default-original-mask.png",
+      "sha256": "62194259abdf15c9ddd00d4d7403bf564c092a0cf081899ff6e01b38056905a1",
+      "bytes": 22834,
+      "width": 329,
+      "height": 690,
+      "policy": "add-only",
+      "source": "alpha from the original exact hair tint layer"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_f02_uniform_qinghe_face-left_listening_v001.webp",
+      "sha256": "7f8608ab4560202f8c4a8055ea6ce5d9c4c308bc4983036a3f85c22ff448935b",
+      "bytes": 524826,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_f02_uniform_maplewood_face-left_listening_v001.webp",
+      "sha256": "3c347f41c046557d99acc77f195123a5217bf0f7334d3784db400dd48004e285",
+      "bytes": 538620,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_f02_uniform_dawnbridge_face-left_listening_v001.webp",
+      "sha256": "bf7477b0c01d8b1048f173ee918ef2f139faa6f4c6fe22f9a39fd2effc6b2f6f",
+      "bytes": 555764,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_f02_uniform_asterwave_face-left_listening_v001.webp",
+      "sha256": "e37143ce50ff3d1758d68c5ea80dc3be9d92c57ed9f72acbd752b46a10176608",
+      "bytes": 516238,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_f02_uniform_meridian_face-left_listening_v001.webp",
+      "sha256": "1ec116dd06a907e3177d7dba7017f58dd9b772d82c7cdcf4e8f37fb1f9dff4b9",
+      "bytes": 530400,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/prom/char_teen_f02_prom_classic_face-right_listening_v001.webp",
+      "sha256": "831d52c3f3707caa16f47b633643feceb677534d3abf69fc025a32b43afe7030",
+      "bytes": 612758,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "original story prom complete transparent runtime candidate"
+    },
+    {
+      "path": "public/assets/characters/teen/prom/char_teen_f02_prom_modern_face-right_listening_v001.webp",
+      "sha256": "0f50084415a51349a5e4797e13867e4825689e59fbfecb3789122829febc886b",
+      "bytes": 512930,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "original story prom complete transparent runtime candidate"
+    },
+    {
+      "path": "public/assets/characters/teen/char_teen_m01_casual_face-left_listening_v001.webp",
+      "sha256": "6fe4fb7fbfa0f9dcd60d8daf02750e1878e05cdebb9d80da87b1201baf1b2b34",
+      "bytes": 113112,
+      "width": 191,
+      "height": 690,
+      "policy": "missing-only",
+      "source": "canonical original daily (F02 high-resolution recovered original; others original actor archive)"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m01/default-original-dye.webp",
+      "sha256": "c37b4de680d2c23032f706f9d9fc898bfb97a1aff7fd1b1032a89afb209d9fb2",
+      "bytes": 44128,
+      "width": 191,
+      "height": 690,
+      "policy": "add-only",
+      "source": "original complete actor with its registered mask"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m01/default-original-mask.png",
+      "sha256": "e9d63d0a09e74c13b4b632f1d6ff3ef729874a768caa10695fb1dd1d2f54d1b0",
+      "bytes": 9021,
+      "width": 191,
+      "height": 690,
+      "policy": "add-only",
+      "source": "alpha from the original exact hair tint layer"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_m01_uniform_qinghe_face-left_listening_v001.webp",
+      "sha256": "9b081920df93451519c856fa2ca23bd2457471b92e5776a5b5a06a66b397a07e",
+      "bytes": 429228,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_m01_uniform_maplewood_face-left_listening_v001.webp",
+      "sha256": "69a0a33f0e3a35bbe2bb8742021a6d676f69f4f632636f0c5dc09901a94da621",
+      "bytes": 453092,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_m01_uniform_dawnbridge_face-left_listening_v001.webp",
+      "sha256": "cee467c5f36a7784b1677c5d5d68b44ecd2ea46b909d545a1ee89f92003b4a18",
+      "bytes": 451832,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_m01_uniform_asterwave_face-left_listening_v001.webp",
+      "sha256": "2e88efef202c4375a48921ca578c95942752b7f6471b0ad47397e5a40b696044",
+      "bytes": 438662,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_m01_uniform_meridian_face-left_listening_v001.webp",
+      "sha256": "f89dde39392a4771f38f7f0b597231f8fc10fc33390897f9c0e5107e447927a4",
+      "bytes": 435488,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/prom/char_teen_m01_prom_classic_face-right_listening_v001.webp",
+      "sha256": "2c6a20758cf900cf892d2dd12c69220b893e7d9f5096212a44e3ee254a2ca556",
+      "bytes": 432204,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "original story prom complete transparent runtime candidate"
+    },
+    {
+      "path": "public/assets/characters/teen/prom/char_teen_m01_prom_modern_face-right_listening_v001.webp",
+      "sha256": "397c8ef4e4510749bb9835caa083de8346399e3237d67acf67760ad489eaaac5",
+      "bytes": 418454,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "original story prom complete transparent runtime candidate"
+    },
+    {
+      "path": "public/assets/characters/teen/char_teen_m02_casual_face-left_listening_v001.webp",
+      "sha256": "ad887b836b5043756706e8b7208cc939f26fba7569fc45f0f3857c6904966ae8",
+      "bytes": 128040,
+      "width": 259,
+      "height": 690,
+      "policy": "missing-only",
+      "source": "canonical original daily (F02 high-resolution recovered original; others original actor archive)"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m02/default-original-dye.webp",
+      "sha256": "214b2e7ff93c6ce3a543144847fe94640bfc1aead0abc1448f52543c20902af8",
+      "bytes": 46462,
+      "width": 259,
+      "height": 690,
+      "policy": "add-only",
+      "source": "original complete actor with its registered mask"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m02/default-original-mask.png",
+      "sha256": "fcc0286749b8e84dae69565aac60f47aff0ea5833427c6f5a7cf4f03e8ea3552",
+      "bytes": 7756,
+      "width": 259,
+      "height": 690,
+      "policy": "add-only",
+      "source": "alpha from the original exact hair tint layer"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_m02_uniform_qinghe_face-left_listening_v001.webp",
+      "sha256": "dd0e0b8ac0b9a11aaf563d31b8ef8173bf910b2f2514e832f31d59bcd25b22e4",
+      "bytes": 398824,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_m02_uniform_maplewood_face-left_listening_v001.webp",
+      "sha256": "5613f500f39d8ef049391f827fdc9f66225938f114f671ac5823d86ff41f9397",
+      "bytes": 433714,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_m02_uniform_dawnbridge_face-left_listening_v001.webp",
+      "sha256": "1412ea8678d59d9edfcb644a4928db67b363e7bf53a2e368c1519ef0058624af",
+      "bytes": 430322,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_m02_uniform_asterwave_face-left_listening_v001.webp",
+      "sha256": "24f79c723f74c1b129e1611cf8e33f083643cf3b2216bbe65c065fb11a6245a1",
+      "bytes": 417220,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/uniform/char_teen_m02_uniform_meridian_face-left_listening_v001.webp",
+      "sha256": "ece4fa57471150b4b7252b44f58ddc94ed0e590439120f994efac9c0839a9173",
+      "bytes": 407576,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "V009 original master; conservative transparent missing-file fallback (local edge matte and spill cleanup; never overwrite live native)"
+    },
+    {
+      "path": "public/assets/characters/teen/prom/char_teen_m02_prom_classic_face-left_listening_v001.webp",
+      "sha256": "17d67ef07fead86ea728a96899eb890b1b479a58b95802de325a4f2aae1e256b",
+      "bytes": 462098,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "original story prom complete transparent runtime candidate"
+    },
+    {
+      "path": "public/assets/characters/teen/prom/char_teen_m02_prom_modern_face-left_listening_v001.webp",
+      "sha256": "8c18be9e26c23611bd34e720449927cd53926f2ee015c80c90d0bd5610a4963a",
+      "bytes": 437794,
+      "width": 1024,
+      "height": 1536,
+      "policy": "missing-only",
+      "source": "original story prom complete transparent runtime candidate"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-extensions.webp",
+      "sha256": "0d22678d4c1539172d0e5ca54870f90fbfff192e32d020bffe67a8c9184977ad",
+      "bytes": 156794,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "recovered original complete F01 playtest-looks artwork"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-extensions-mask.png",
+      "sha256": "c9e257fd0042e50ed37902a8027be3419910a838b8ea2e71fd6843ad42e01635",
+      "bytes": 89182,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "same-image reviewed legacy hair-only mask"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-original.webp",
+      "sha256": "290d95cc2971d6dd1ed0f5d933402284a46125e96bfacf8fb9905cdf5b83596a",
+      "bytes": 152684,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "recovered original complete F01 playtest-looks artwork"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-original-mask.png",
+      "sha256": "ef5eee3e1f136532a627eebccf7ddba436e6775d513136fe181b3a7e87eef3d1",
+      "bytes": 30467,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "same-image reviewed legacy hair-only mask"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-asterwave-extensions.webp",
+      "sha256": "6be9250247aacc62536e8198cc7d3c0a32fbe97ae4fbbdf02a75eb450e2d6f3a",
+      "bytes": 130532,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "recovered original complete F01 playtest-looks artwork"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-asterwave-extensions-mask.png",
+      "sha256": "0fd3babe89e10242313c58bc986415427d258644406d08285c8ea10ebf150262",
+      "bytes": 89173,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "same-image reviewed legacy hair-only mask"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-dawnbridge-extensions.webp",
+      "sha256": "75c3effd11ceb8a086378854d3adcc9578ed280f198c420f70f29efca588085a",
+      "bytes": 141810,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "recovered original complete F01 playtest-looks artwork"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-dawnbridge-extensions-mask.png",
+      "sha256": "8f58bdd04fb2ef8a1aeb23aa7180fcb080cc0643a3ef2ce7ea8cca3a204b7d39",
+      "bytes": 89160,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "same-image reviewed legacy hair-only mask"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-maplewood-extensions.webp",
+      "sha256": "72bef8ef347522718282192e9b12b573def5b12e1deec4fd5d39cc8d90a202bd",
+      "bytes": 134392,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "recovered original complete F01 playtest-looks artwork"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-maplewood-extensions-mask.png",
+      "sha256": "095c2fd47d97302b020d6f6439909768b03b3d3aecaac0dc48f59233382ba92b",
+      "bytes": 89171,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "same-image reviewed legacy hair-only mask"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-qinghe-extensions.webp",
+      "sha256": "b10ba1ed1c64bdabefc522a89fbb14f29b42bb17b3fae16852fe511b27989ebc",
+      "bytes": 129688,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "recovered original complete F01 playtest-looks artwork"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-qinghe-extensions-mask.png",
+      "sha256": "0a710e49b02ba4fa33de3841f59c86b85a24834955363164e349fd5be521a935",
+      "bytes": 89195,
+      "width": 1024,
+      "height": 1536,
+      "policy": "add-only",
+      "source": "same-image reviewed legacy hair-only mask"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/burgundy-training-kit-original.webp",
+      "sha256": "4d4c76488ed3887a50ab01b00bb81fafacd81be582b5c6868b68e58fad34bc02",
+      "bytes": 440668,
+      "width": 467,
+      "height": 1528,
+      "policy": "add-only",
+      "source": "new full-figure original-identity training outfit edit; visual review"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f02/burgundy-training-kit-original.webp",
+      "sha256": "7ecf3f58d6d85d796770e8509233eae56a900e801eeb6a39ba3ef0fcafca003b",
+      "bytes": 466102,
+      "width": 750,
+      "height": 1518,
+      "policy": "add-only",
+      "source": "new full-figure original-identity training outfit edit; visual review"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m01/burgundy-training-kit-original.webp",
+      "sha256": "ffb725d1d225ef63ea0cd6914644909d0f228265382db09211edd00ae9b0a1de",
+      "bytes": 423024,
+      "width": 445,
+      "height": 1523,
+      "policy": "add-only",
+      "source": "new full-figure original-identity training outfit edit; visual review"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m02/burgundy-training-kit-original.webp",
+      "sha256": "dbdb72daa0377aea5e19282293aa4e543843381de591ed84e80198c6c621124f",
+      "bytes": 428958,
+      "width": 525,
+      "height": 1495,
+      "policy": "add-only",
+      "source": "new full-figure original-identity training outfit edit; visual review"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f01-original.webp",
+      "sha256": "a86e2c023bbda3ffbbb84df5588dc867019cbae1acc9515b4b502fb0bfc2993f",
+      "bytes": 43542,
+      "width": 332,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f01-original-mask.png",
+      "sha256": "8389190bce668f957bf6208c90c7ca96bcbd0d79dfb1d63f82c04cd5f04364b3",
+      "bytes": 9280,
+      "width": 332,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f01-tailored.webp",
+      "sha256": "2e2eaeb9dce5b32721b4ada98cd22516d45c575a11361621bd32c8ee7fc320f3",
+      "bytes": 40492,
+      "width": 327,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f01-tailored-mask.png",
+      "sha256": "6f2e94fc79e05bb454a79b03c925c5d2fbf01d7aa7b6754213005c0f25e55fdc",
+      "bytes": 7264,
+      "width": 327,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f01-styled.webp",
+      "sha256": "cac26aa9a9ae27c3aa6c08eb65a2f420b18d25be5de5f995a2fc2a1b548ac86a",
+      "bytes": 46388,
+      "width": 322,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f01-styled-mask.png",
+      "sha256": "eb906720d8f5856c806c330c77469016d62f8fdd9cdd7f27e3bc32505818db66",
+      "bytes": 11097,
+      "width": 322,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f01-extensions.webp",
+      "sha256": "c9ce15a0facd5fa65b52be4ae4e3ef76a59ef52c192033ba2eb1334a11691719",
+      "bytes": 43938,
+      "width": 316,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f01-extensions-mask.png",
+      "sha256": "510c2ed5c77321cc3a537b79db1e0a20df1c7c5e7ecfa6fe0d00ebb1d377ac29",
+      "bytes": 12415,
+      "width": 316,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f02-original.webp",
+      "sha256": "51759d579c6181938832026b87d494e7a187a7ac911d756dcff9d86088e30cfc",
+      "bytes": 45388,
+      "width": 338,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f02-original-mask.png",
+      "sha256": "7eecc7b9d04decff7cad45a890a801bb7bfee5b8f94102f1e0ef05082f196bf2",
+      "bytes": 11714,
+      "width": 338,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f02-tailored.webp",
+      "sha256": "ddb05b47e5614eef390c34d978a396a73e19504ec329e9e883c0fa617316f15b",
+      "bytes": 40658,
+      "width": 335,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f02-tailored-mask.png",
+      "sha256": "d2654a9c52757f87eb278e66b54a80f0eacd75b89a764b6c68f26f8c9fcdc610",
+      "bytes": 8313,
+      "width": 335,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f02-styled.webp",
+      "sha256": "04c2715397a3cb5d11659198a1faaa2c9091a416c9c3af5f0675656ac6a1c41f",
+      "bytes": 40966,
+      "width": 320,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f02-extensions.webp",
+      "sha256": "409d05a6c28502344f275b364a96a0091bcef1ace44db71d92ae0567a043d5d4",
+      "bytes": 44058,
+      "width": 341,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m01-original.webp",
+      "sha256": "cbbd74d25f345d37316c0e2208dac21b0a395da172cb4cdc0f6d7a2700129320",
+      "bytes": 42266,
+      "width": 341,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m01-original-mask.png",
+      "sha256": "a1bc6f41c500843aefca23ee652018cbce30d4a026e26962d9f077698ae82b76",
+      "bytes": 6689,
+      "width": 341,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m01-tailored.webp",
+      "sha256": "30b1d56ecc832bf7bf9225dcd7513d734882a3db377b1924e5458fceb1d3cebb",
+      "bytes": 39560,
+      "width": 341,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m01-tailored-mask.png",
+      "sha256": "93862e57d8f1808e257ab545dcb76dcdf029ee993a6efae3f86177dc5896d43a",
+      "bytes": 7512,
+      "width": 341,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m01-styled.webp",
+      "sha256": "702db884c01259e53fc4cce987b14e5ba75d9228827d57ba5a5ab0ead9a5921c",
+      "bytes": 42076,
+      "width": 331,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m01-styled-mask.png",
+      "sha256": "30d803c16a598fc6a29017e6b35421aba4dbbf281fd7d7e36122a4263a97f58b",
+      "bytes": 8641,
+      "width": 331,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m01-extensions.webp",
+      "sha256": "613d76f25a23a657b1ce39e312fa527f1cf59c27a77c5565f98cd98d11ff1e21",
+      "bytes": 42124,
+      "width": 337,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m01-extensions-mask.png",
+      "sha256": "5ef4909939ffdda849df37b642298ad3e3e91074f0320c864c515dc0a8923261",
+      "bytes": 10652,
+      "width": 337,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m02-original.webp",
+      "sha256": "81f539ef57f701d8274f04e21f520d5676916c5e2a480e8b2800a32532fe3a42",
+      "bytes": 44628,
+      "width": 346,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m02-original-mask.png",
+      "sha256": "5704fadad6dcd587477ee215bf8bff1ecad1edae431ab15cb147dd3332d0e397",
+      "bytes": 6291,
+      "width": 346,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m02-tailored.webp",
+      "sha256": "6103a331cbb6320f127113d975000aa8cd3bd97ff69153c9095c13ecadd12b02",
+      "bytes": 41548,
+      "width": 338,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m02-tailored-mask.png",
+      "sha256": "6e8e34e984f24520f5b638bb187a5b4d2838d4afaf66645f4216158a192dd7ac",
+      "bytes": 5763,
+      "width": 338,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m02-styled.webp",
+      "sha256": "60caa433206649906b1dbcb586c69d8dc3f25fc61044826fad7577aaad3cee08",
+      "bytes": 43504,
+      "width": 335,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m02-styled-mask.png",
+      "sha256": "5396ed57a8c1b57890d5087c02be97f66e954d04bb46098d75962e713f463b30",
+      "bytes": 6770,
+      "width": 335,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m02-extensions.webp",
+      "sha256": "83d940bdab1ad9cb6ab5ab5de9f24e104bc7d85551d252d17811e28e31759ae8",
+      "bytes": 43704,
+      "width": 343,
+      "height": 500,
+      "policy": "add-only",
+      "source": "Rink-Looks full figure: jacket, gloves, actual figure skates and blades"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/m02-extensions-mask.png",
+      "sha256": "ac18baa19f1ec415754ff407103047077671c318be39cd38c2c566f4dc7353e2",
+      "bytes": 6186,
+      "width": 343,
+      "height": 500,
+      "policy": "add-only",
+      "source": "original matched tint coverage with protected skin/clip and per-style boundary corrections; visual QA"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f02-styled-mask.png",
+      "sha256": "ce7355e20346af51023f98b0a0a49349c8e92111783532558a7d0ad56ad85d19",
+      "bytes": 5630,
+      "width": 320,
+      "height": 500,
+      "policy": "add-only",
+      "source": "source-pixel corrected skating pigment mask with explicit full face/ear exclusion"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/skating/f02-extensions-mask.png",
+      "sha256": "da49ca29c55787d1d1d854627986bea654447b2177718dac041f34a50be0c805",
+      "bytes": 9280,
+      "width": 341,
+      "height": 500,
+      "policy": "add-only",
+      "source": "source-pixel corrected skating pigment mask with explicit full face/ear exclusion"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-tailored.webp",
+      "sha256": "d0ecd345763a888334f06e7b8bbcb22f60d1a2ad3c74d2090490675046097d58",
+      "bytes": 229834,
+      "width": 284,
+      "height": 967,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-styled.webp",
+      "sha256": "b2db2c23b4a16620c8d1b2b700f0b5a9101b2bb53e53073d9eb70590e7178aa2",
+      "bytes": 238652,
+      "width": 293,
+      "height": 979,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-extensions.webp",
+      "sha256": "b98bdfd619c3152829e8888a60bf4e73dfd80777b61db8374ee2ed63b4c1cdc6",
+      "bytes": 259642,
+      "width": 325,
+      "height": 980,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f02/default-tailored.webp",
+      "sha256": "321b693f59bc707c5f2f6b9db92ee9b409dd6a5bc1074649ebff26722415a906",
+      "bytes": 259776,
+      "width": 365,
+      "height": 952,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f02/default-styled.webp",
+      "sha256": "7394bdff4da85f3b34eb0da9e210b23ce57fa32b28a334db8d95dc461ceff1de",
+      "bytes": 258240,
+      "width": 363,
+      "height": 989,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f02/default-extensions.webp",
+      "sha256": "f43f6c5757ba5c3d3f9d3fd9c93aac215bab968dd2d5b51e89064336fd71d848",
+      "bytes": 270176,
+      "width": 364,
+      "height": 953,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m01/default-tailored.webp",
+      "sha256": "f9944b0365667cd4bf7477d9724ce0dceb6f8dbaada6e80c85ddd536d18261a3",
+      "bytes": 213536,
+      "width": 284,
+      "height": 971,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m01/default-styled.webp",
+      "sha256": "cdf4052b4bb1f7a94f39b9f1bdc9ecb15afc7fdf3b4867c3b79d0a95675fc257",
+      "bytes": 222726,
+      "width": 283,
+      "height": 984,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m01/default-extensions.webp",
+      "sha256": "a295224ebf741e71bfe38e3203b6a621c2b1b0afaa7460fa676fcab663ee9e75",
+      "bytes": 232032,
+      "width": 284,
+      "height": 978,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m02/default-tailored.webp",
+      "sha256": "95dae50e910aa2eccf94479e36cc0e86a66544dce1e2df8057378bf1d83c8701",
+      "bytes": 218534,
+      "width": 303,
+      "height": 962,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m02/default-styled.webp",
+      "sha256": "187613911c114dde3c1da4bf7a9afb4e14ed0eec4609d537c788a85e47975960",
+      "bytes": 213788,
+      "width": 300,
+      "height": 972,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/m02/default-extensions.webp",
+      "sha256": "6eeba87f595410703480fcb4df0ff6be21ed359790f779498f7a52e5f83bc807",
+      "bytes": 219174,
+      "width": 302,
+      "height": 970,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-meridian-tailored.webp",
+      "sha256": "ebc0e9f655df4b7e3ce044492d12189b20d151cec6080acee67b75725f2412b0",
+      "bytes": 199796,
+      "width": 277,
+      "height": 976,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-meridian-styled.webp",
+      "sha256": "510cfbf92f653b439407f54327bd65785b4240c9b8e332bea6069c79fa65e16c",
+      "bytes": 213122,
+      "width": 296,
+      "height": 986,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-meridian-extensions.webp",
+      "sha256": "177b9e662c9d5e3527db547e5ae5c181d66d9e0568bbb1d47804ac128f038f55",
+      "bytes": 231012,
+      "width": 307,
+      "height": 985,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f02/uniform-maplewood-tailored.webp",
+      "sha256": "abfb6122618281b51831efd0250424e5c7dddd6a158ae58b413042c0173ab3b3",
+      "bytes": 215838,
+      "width": 365,
+      "height": 963,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f02/uniform-maplewood-styled.webp",
+      "sha256": "f675a91bec827769cd650e4e7c11a583aae5121837a87633b36956f22baf71e0",
+      "bytes": 212266,
+      "width": 384,
+      "height": 999,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f02/uniform-maplewood-extensions.webp",
+      "sha256": "a5b71ee1a36e51bbaed898704f495c1c18a3b9a5deb14f34a526ac09a1e585c8",
+      "bytes": 227522,
+      "width": 359,
+      "height": 961,
+      "policy": "add-only",
+      "source": "new complete full-body hairstyle illustration, individually cropped from reviewed atlas; natural color until exact matching mask is approved"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/asterwave-hoodie.webp",
+      "sha256": "c967cb1c002247570b859d0f05b055374cf1763e619437438624d21adad1237f",
+      "bytes": 26366,
+      "width": 297,
+      "height": 354,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/asterwave-team-kit.webp",
+      "sha256": "72a7f37e147c2e21b40457543a77b24fdf97ad7e454ffb6cb842a23939332776",
+      "bytes": 23756,
+      "width": 226,
+      "height": 387,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/burgundy-training-kit.webp",
+      "sha256": "449c4067a33d322b3a39bd9581ee6faa59805e8c931036c4158c3bee98afd584",
+      "bytes": 18500,
+      "width": 204,
+      "height": 325,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/campus-hoodie.webp",
+      "sha256": "a72827524eef3840a38942c90688743ea3b08f7dfae50f485f1e6a903d3af18e",
+      "bytes": 18262,
+      "width": 244,
+      "height": 303,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/cream-cardigan-lilac-skirt.webp",
+      "sha256": "ba7d1410087ef7e08de7874b8e97a7440a391ea419be1232583f28b1f9b9d914",
+      "bytes": 21334,
+      "width": 171,
+      "height": 323,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/dawnbridge-hoodie.webp",
+      "sha256": "ec15c770dbba1bf2d21b4349eae6f769a8774e5f0bd126e3259d8fa0fd08a005",
+      "bytes": 26472,
+      "width": 291,
+      "height": 353,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/dawnbridge-team-kit.webp",
+      "sha256": "a512afcb700ee3ef9b83260039fa0ca011b00669fec7f0263af43a68de4b3dd8",
+      "bytes": 23716,
+      "width": 229,
+      "height": 385,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/gold-track-kit.webp",
+      "sha256": "72ff06d41bb8bd40f0d011e65c506779b34ef52a2bf3973e91ff77f0b5a656c7",
+      "bytes": 19278,
+      "width": 166,
+      "height": 344,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/ivory-formal-set.webp",
+      "sha256": "1101837bc47de3e26247ba2b4ef1bb2ff6c4a65919b991a31fbd3f20729bb8ca",
+      "bytes": 15540,
+      "width": 152,
+      "height": 352,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/maplewood-hoodie.webp",
+      "sha256": "a64a1491a45e8de926ec683aaf440171c49eba24f991b831d9845bd99680319f",
+      "bytes": 25780,
+      "width": 289,
+      "height": 350,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/maplewood-team-kit.webp",
+      "sha256": "d1ad1a51a0142303c6891b44e28b66510408c20ca64d3c9dbbc1de2deab9960a",
+      "bytes": 23512,
+      "width": 229,
+      "height": 384,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/meridian-hoodie.webp",
+      "sha256": "e14a039b40b38fec1f9c4c447c3e0137fc32e47d5a29e60809a867e5d429fa7d",
+      "bytes": 27908,
+      "width": 303,
+      "height": 354,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/meridian-team-kit.webp",
+      "sha256": "7dfafe620754ec3694c34fb55c602e8f4a321b8a73f111012a1b5615eaf25ccb",
+      "bytes": 23112,
+      "width": 230,
+      "height": 386,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/midnight-prom-gown.webp",
+      "sha256": "e89d8bef40c79d5db032880cade372c74cec626b063bf31ccd94a2e70dc07eb5",
+      "bytes": 20252,
+      "width": 234,
+      "height": 353,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/navy-overshirt-trousers.webp",
+      "sha256": "669a4fe998a25d494ad380d31d40685aebc1513f6924959942ae79095fc3c2a0",
+      "bytes": 15262,
+      "width": 166,
+      "height": 347,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/orange-varsity-chinos.webp",
+      "sha256": "9aeeaf9e5e7423857287fe33566fb4deda96e81f3c501b4170d95e53ba6590dd",
+      "bytes": 20124,
+      "width": 180,
+      "height": 347,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/plum-formal-suit.webp",
+      "sha256": "4daf4c80203d5212171d849f44cad59eeb0c54c8345919933fd108f5de0bbde6",
+      "bytes": 15088,
+      "width": 153,
+      "height": 355,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/qinghe-hoodie.webp",
+      "sha256": "1deb9724998426e232ddf16808da1635907c9df3ada62a1110cbd2de3f15c404",
+      "bytes": 28072,
+      "width": 283,
+      "height": 355,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/qinghe-team-kit.webp",
+      "sha256": "3c0d889c7ec629de725d38254b9e7e55ebd053f9dbd4aeecb12701f3f84ef468",
+      "bytes": 23848,
+      "width": 223,
+      "height": 385,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/rose-prom-dress.webp",
+      "sha256": "4b34fd2f55fcaf90d936ae455ba6faf61af83dd29cd2954900db76b64285d425",
+      "bytes": 20880,
+      "width": 217,
+      "height": 327,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/sage-hoodie-jeans.webp",
+      "sha256": "c997ff1cc3a2fd1ce67b9e4708c26cc815ab998ee0918e9ef1f5e9ba9b07d0e0",
+      "bytes": 17656,
+      "width": 165,
+      "height": 349,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    },
+    {
+      "path": "public/assets/characters/shared-wardrobe/catalog/violet-basketball-kit.webp",
+      "sha256": "edb411bee49ea08efff538797babad6f34f149fbd3c86b1a0d1ca9bce16ed803",
+      "bytes": 15928,
+      "width": 165,
+      "height": 325,
+      "policy": "missing-only",
+      "source": "recovered exact catalogue garment; NOT wearable character art"
+    }
+  ],
+  "standing": [
+    {
+      "identity": "childF01",
+      "outfit": "default",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/standing/f01/default-original-dye.webp",
+      "mask": "/assets/characters/avatar-v3/standing/f01/default-original-mask.png",
+      "status": "dye-companion-native-first"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "default",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/standing/f02/default-original-dye.webp",
+      "mask": "/assets/characters/avatar-v3/standing/f02/default-original-mask.png",
+      "status": "dye-companion-native-first"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "default",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/standing/m01/default-original-dye.webp",
+      "mask": "/assets/characters/avatar-v3/standing/m01/default-original-mask.png",
+      "status": "dye-companion-native-first"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "default",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/standing/m02/default-original-dye.webp",
+      "mask": "/assets/characters/avatar-v3/standing/m02/default-original-mask.png",
+      "status": "dye-companion-native-first"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-extensions.webp",
+      "mask": "/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-extensions-mask.png",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "cream-cardigan-lilac-skirt",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-original.webp",
+      "mask": "/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-original-mask.png",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "uniform-asterwave",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/f01/uniform-asterwave-extensions.webp",
+      "mask": "/assets/characters/avatar-v3/standing/f01/uniform-asterwave-extensions-mask.png",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "uniform-dawnbridge",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/f01/uniform-dawnbridge-extensions.webp",
+      "mask": "/assets/characters/avatar-v3/standing/f01/uniform-dawnbridge-extensions-mask.png",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "uniform-maplewood",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/f01/uniform-maplewood-extensions.webp",
+      "mask": "/assets/characters/avatar-v3/standing/f01/uniform-maplewood-extensions-mask.png",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "uniform-qinghe",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/f01/uniform-qinghe-extensions.webp",
+      "mask": "/assets/characters/avatar-v3/standing/f01/uniform-qinghe-extensions-mask.png",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "burgundy-training-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/standing/f01/burgundy-training-kit-original.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "burgundy-training-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/standing/f02/burgundy-training-kit-original.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "burgundy-training-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/standing/m01/burgundy-training-kit-original.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "burgundy-training-kit",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/standing/m02/burgundy-training-kit-original.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "default",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v3/standing/f01/default-tailored.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "default",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v3/standing/f01/default-styled.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "default",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/f01/default-extensions.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "default",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v3/standing/f02/default-tailored.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "default",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v3/standing/f02/default-styled.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "default",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/f02/default-extensions.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "default",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v3/standing/m01/default-tailored.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "default",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v3/standing/m01/default-styled.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childM01",
+      "outfit": "default",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/m01/default-extensions.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "default",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v3/standing/m02/default-tailored.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "default",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v3/standing/m02/default-styled.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childM02",
+      "outfit": "default",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/m02/default-extensions.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "uniform-meridian",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v3/standing/f01/uniform-meridian-tailored.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "uniform-meridian",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v3/standing/f01/uniform-meridian-styled.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF01",
+      "outfit": "uniform-meridian",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/f01/uniform-meridian-extensions.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "uniform-maplewood",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v3/standing/f02/uniform-maplewood-tailored.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "uniform-maplewood",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v3/standing/f02/uniform-maplewood-styled.webp",
+      "status": "verified-complete"
+    },
+    {
+      "identity": "childF02",
+      "outfit": "uniform-maplewood",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/standing/f02/uniform-maplewood-extensions.webp",
+      "status": "verified-complete"
+    }
+  ],
+  "skating": [
+    {
+      "identity": "childF01",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/skating/f01-original.webp",
+      "mask": "/assets/characters/avatar-v3/skating/f01-original-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childF01",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v3/skating/f01-tailored.webp",
+      "mask": "/assets/characters/avatar-v3/skating/f01-tailored-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childF01",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v3/skating/f01-styled.webp",
+      "mask": "/assets/characters/avatar-v3/skating/f01-styled-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childF01",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/skating/f01-extensions.webp",
+      "mask": "/assets/characters/avatar-v3/skating/f01-extensions-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childF02",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/skating/f02-original.webp",
+      "mask": "/assets/characters/avatar-v3/skating/f02-original-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childF02",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v3/skating/f02-tailored.webp",
+      "mask": "/assets/characters/avatar-v3/skating/f02-tailored-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childF02",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v3/skating/f02-styled.webp",
+      "mask": "/assets/characters/avatar-v3/skating/f02-styled-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childF02",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/skating/f02-extensions.webp",
+      "mask": "/assets/characters/avatar-v3/skating/f02-extensions-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childM01",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/skating/m01-original.webp",
+      "mask": "/assets/characters/avatar-v3/skating/m01-original-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childM01",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v3/skating/m01-tailored.webp",
+      "mask": "/assets/characters/avatar-v3/skating/m01-tailored-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childM01",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v3/skating/m01-styled.webp",
+      "mask": "/assets/characters/avatar-v3/skating/m01-styled-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childM01",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/skating/m01-extensions.webp",
+      "mask": "/assets/characters/avatar-v3/skating/m01-extensions-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childM02",
+      "style": "original",
+      "src": "/assets/characters/avatar-v3/skating/m02-original.webp",
+      "mask": "/assets/characters/avatar-v3/skating/m02-original-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childM02",
+      "style": "tailored",
+      "src": "/assets/characters/avatar-v3/skating/m02-tailored.webp",
+      "mask": "/assets/characters/avatar-v3/skating/m02-tailored-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childM02",
+      "style": "styled",
+      "src": "/assets/characters/avatar-v3/skating/m02-styled.webp",
+      "mask": "/assets/characters/avatar-v3/skating/m02-styled-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    },
+    {
+      "identity": "childM02",
+      "style": "extensions",
+      "src": "/assets/characters/avatar-v3/skating/m02-extensions.webp",
+      "mask": "/assets/characters/avatar-v3/skating/m02-extensions-mask.png",
+      "footwear": "ice-skates",
+      "activity": "skating",
+      "gear": "rink-rental",
+      "pose": "side"
+    }
+  ],
+  "quarantined": [
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-styled.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-styled-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-tailored.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/cream-cardigan-lilac-skirt-tailored-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-styled.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-styled-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-tailored.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-tailored-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-asterwave-styled.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-asterwave-styled-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-asterwave-tailored.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-asterwave-tailored-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-dawnbridge-styled.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-dawnbridge-styled-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-dawnbridge-tailored.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-dawnbridge-tailored-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-maplewood-styled.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-maplewood-styled-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-maplewood-tailored.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-maplewood-tailored-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-meridian-styled.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-meridian-styled-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-meridian-tailored.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-meridian-tailored-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-qinghe-styled.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-qinghe-styled-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-qinghe-tailored.webp",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-qinghe-tailored-mask.png",
+      "reason": "Original playtest composite has visibly torn neck and collar; do not render."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-extensions.webp",
+      "reason": "Replaced by new seamless full-figure art."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/default-extensions-mask.png",
+      "reason": "Replaced by new seamless full-figure art."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-meridian-extensions.webp",
+      "reason": "Replaced by new seamless full-figure art."
+    },
+    {
+      "path": "public/assets/characters/avatar-v3/standing/f01/uniform-meridian-extensions-mask.png",
+      "reason": "Replaced by new seamless full-figure art."
+    }
+  ],
+  "coverage": {
+    "standingShapeCombinations": 480,
+    "standingShapesReady": 60,
+    "standingShapesWithExactDyeMask": 10,
+    "skatingShapes": 16
+  }
+}

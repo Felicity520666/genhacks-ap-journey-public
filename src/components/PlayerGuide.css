@@ -1,0 +1,32 @@
+.player-guide.menu__panel {
+  width: min(52rem, calc(100% - 1.25rem));
+  max-width: none;
+  margin: 1rem auto 4rem;
+  overflow-wrap: anywhere;
+}
+.player-guide__header, .player-guide__buttons, .player-guide__labels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+}
+.player-guide__header { justify-content: space-between; }
+.player-guide h1, .player-guide h2 { font-family: var(--font-display); }
+.player-guide .btn { min-height: 44px; white-space: normal; }
+.player-guide__card {
+  margin-block: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+.player-guide kbd {
+  padding: .22rem .45rem;
+  border: 1px solid var(--color-border);
+  border-radius: .35rem;
+  font: inherit;
+  font-weight: 650;
+}
+@media (max-width: 480px) {
+  .player-guide__buttons > .btn { flex: 1 1 auto; }
+}

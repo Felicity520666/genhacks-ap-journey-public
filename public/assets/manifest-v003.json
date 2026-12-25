@@ -1,0 +1,50 @@
+{
+  "packId": "genhacks-ap-journey-character-expansion-v003",
+  "extends": "genhacks-ap-journey-art-correction-v002",
+  "styleVersion": "modern-luminous-vn-1.1",
+  "defaultLocale": "en",
+  "supportedLocales": ["en", "zh-CN", "es", "fr", "de", "hi", "ar", "ko", "zh-TW", "ja"],
+  "playerAppearances": {
+    "female": ["childF01", "childF02"],
+    "male": ["childM01", "childM02"]
+  },
+  "characterAdditions": {
+    "childF01": {
+      "face-right": {
+        "determined": "/assets/characters/child/f01/char_child_f01_face-right_determined_v003.webp"
+      }
+    },
+    "childF02": {
+      "identityLocks": ["deep warm-brown skin", "two low curly puffs", "two yellow barrettes", "hazel-brown eyes", "mint bomber", "coral notebook"],
+      "face-left": {
+        "listening": "/assets/characters/child/f02/char_child_f02_face-left_listening_v003.webp"
+      }
+    },
+    "childM01": {
+      "face-right": {
+        "determined": "/assets/characters/child/m01/char_child_m01_face-right_determined_v003.webp"
+      }
+    },
+    "childM02": {
+      "identityLocks": ["medium warm-brown skin", "side-swept black hair", "dark-brown eyes", "rust-orange hoodie", "indigo notebook"],
+      "face-left": {
+        "listening": "/assets/characters/child/m02/char_child_m02_face-left_listening_v003.webp"
+      }
+    },
+    "mother01": {
+      "face-left": {
+        "listening": "/assets/characters/npc/char_mother_01_face-left_listening_v003.webp"
+      }
+    },
+    "teacherRivera01": {
+      "displayNameKey": "characters.teacherRivera.name",
+      "identityLocks": ["warm-brown complexion", "curly black half-back hair", "muted-blue clip", "rounded glasses", "teal cardigan", "navy tablet"],
+      "face-right": {
+        "explaining": "/assets/characters/npc/char_teacher_rivera_01_face-right_explaining_v003.webp",
+        "listening": "/assets/characters/npc/char_teacher_rivera_01_face-right_listening_v003.webp"
+      }
+    }
+  },
+  "stageRule": "left slot uses face-right; right slot uses face-left; choose a separately generated asset and never CSS-mirror it",
+  "localizationRule": "All character names and labels are localized HTML text; English remains the first-load default."
+}

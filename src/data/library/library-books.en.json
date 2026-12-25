@@ -1,0 +1,63 @@
+[
+  {
+    "id": "ap-ab-course-map",
+    "title": "College Board · AP Calculus AB Course Map",
+    "publisher": "College Board",
+    "topics": ["course-map"],
+    "summary": "Use the official course page to see how the AB units fit together, then pick one topic for today's study session.",
+    "studyNote": "If you can calculate a derivative but have trouble explaining what it means in a problem, review the applications of differentiation.",
+    "links": [{ "label": "Open official course and framework", "url": "https://apcentral.collegeboard.org/courses/ap-calculus-ab" }]
+  },
+  {
+    "id": "ap-ab-frq-archive",
+    "title": "College Board · Released FRQ Archive",
+    "publisher": "College Board",
+    "topics": ["exam-practice", "free-response"],
+    "summary": "Find released free-response questions, scoring guidelines, and available student samples on AP Central.",
+    "studyNote": "Start with one question. Write the setup and justification before checking the scoring guide.",
+    "links": [{ "label": "Browse released FRQs", "url": "https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions" }]
+  },
+  {
+    "id": "ap-ab-2025-frq-workbook",
+    "title": "2025 FRQ Workbook · Rates, Area and Volume",
+    "publisher": "College Board",
+    "topics": ["derivatives", "integrals", "free-response"],
+    "summary": "Q1 models the spread of an invasive plant and compares kinds of rates of change. Q2 uses the area between two curves to build volume setups.",
+    "studyNote": "In Q1, label the quantity you are finding before setting up the calculation. In Q2, sketch one slice and identify its dimensions before you integrate.",
+    "links": [
+      { "label": "Open official 2025 questions", "url": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-calculus-ab.pdf" },
+      { "label": "Open official 2025 scoring guidelines", "url": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-calculus-ab.pdf" },
+      { "label": "Open student samples for Question 1", "url": "https://apcentral.collegeboard.org/media/pdf/ap25-apc-calculus-ab-q1.pdf" }
+    ]
+  },
+  {
+    "id": "openstax-calculus",
+    "title": "OpenStax · Limits and the Fundamental Theorem",
+    "publisher": "OpenStax",
+    "topics": ["limits", "integrals"],
+    "summary": "Two textbook starting points for understanding limits and the connection between derivatives and definite integrals.",
+    "studyNote": "Distinguish finding the derivative of an accumulation function from using an antiderivative to evaluate a definite integral.",
+    "links": [
+      { "label": "Read the chapter on limits", "url": "https://openstax.org/books/calculus-volume-1/pages/2-introduction" },
+      { "label": "Read the Fundamental Theorem of Calculus", "url": "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus" }
+    ]
+  },
+  {
+    "id": "khan-ap-ab",
+    "title": "Khan Academy · AP/College Calculus AB",
+    "publisher": "Khan Academy",
+    "topics": ["limits", "derivatives", "integrals", "differential-equations"],
+    "summary": "Review a specific AP Calculus AB unit with lessons and practice, from limits to applications of integration.",
+    "studyNote": "If a topic feels unfamiliar, review one lesson and try its practice before attempting a mixed problem.",
+    "links": [{ "label": "Open the AP Calculus AB course", "url": "https://www.khanacademy.org/math/ap-calculus-ab" }]
+  },
+  {
+    "id": "lamar-calc-i-practice",
+    "title": "Paul's Online Math Notes · Calculus I Practice",
+    "publisher": "Lamar University",
+    "topics": ["limits", "derivatives", "integrals"],
+    "summary": "Find practice organised by topic, with worked solutions available on problem pages.",
+    "studyNote": "Write your first step before opening the solution and compare how each approach starts.",
+    "links": [{ "label": "Browse Calculus I practice", "url": "https://tutorial.math.lamar.edu/Problems/CalcI/CalcI.aspx" }]
+  }
+]

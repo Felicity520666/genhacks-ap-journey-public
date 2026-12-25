@@ -1,0 +1,86 @@
+import { copyByLocale } from '../i18n/copy';
+
+export const GARDEN_COPY = copyByLocale([
+  'welcome', 'activities', 'walk', 'plant', 'swing', 'moment', 'back', 'walkLine', 'swingLine', 'momentLine',
+  'choose', 'planted', 'bloom', 'water', 'sunflower', 'daisy', 'tulip', 'lavender',
+  'ambience', 'play', 'pause', 'sound', 'volume', 'breeze', 'quietSwing', 'audioError', 'audioOff',
+  'campusAlt', 'plotAlt', 'swingAlt', 'momentAlt',
+], {
+  en: [
+    'Take a break among the flowers.', 'Garden activities', 'Flower path', 'Plant flowers', 'Swing', 'See the flower scene', 'Back to the garden',
+    'You take the long way past the flowers. A teacher waves as you pass.', 'You settle onto the swing and take a breath.', 'Under the trees, a student offers a yellow flower to a classmate. She looks up at him and smiles.',
+    'Choose a flower for your patch.', 'You planted your flower. Give it a little water.', 'Your flower is in bloom.', 'Water the flower', 'Sunflower', 'Daisy', 'Tulip', 'Lavender',
+    'Garden ambience', 'Play ambience', 'Pause ambience', 'Soundscape', 'Volume', 'Garden Breeze', 'Quiet Swing', 'The sound could not start. Try pressing Play again.', 'Ambient sound is off in the game’s audio settings.',
+    'Students stroll through a school garden with a gravel path, a flower bed and a rope swing.', 'A raised bed with dark soil, a watering can and a trowel.', 'A rope swing hangs from a tree above the flower beds.', 'A student with curly hair offers a yellow flower to a classmate with round glasses.',
+  ],
+  'zh-CN': [
+    '在花丛边歇一会儿。', '花园活动', '花间小径', '种花', '荡秋千', '看看送花的一幕', '返回花园',
+    '你沿着花间小径绕了一段路。一位老师经过时朝你挥手。', '你坐上秋千，慢慢地吸了一口气。', '树荫下，一位同学送给另一位同学一朵黄花。她抬头看着他，笑了。',
+    '给你的花圃选一种花。', '花种好了，给它浇点水吧。', '你的花开了。', '给花浇水', '向日葵', '雏菊', '郁金香', '薰衣草',
+    '花园环境音', '播放环境音', '暂停环境音', '音景', '音量', '花园微风', '秋千旁的静谧', '无法播放环境音，请再按一次播放。', '游戏音频设置已关闭环境音。',
+    '学生在校园花园里散步，园中有碎石小径、花圃和绳索秋千。', '架高的花圃里有深色泥土，旁边放着浇水壶和小铲。', '花圃上方的树上挂着绳索秋千。', '一位卷发同学送给戴圆眼镜的同学一朵黄花。',
+  ],
+  'zh-TW': [
+    '在花叢旁休息一下。', '花園活動', '花間小徑', '種花', '盪鞦韆', '看看送花的一幕', '回到花園',
+    '你沿著花間小徑多走了一段路。一位老師經過時朝你揮手。', '你坐上鞦韆，慢慢吸了一口氣。', '樹蔭下，一位同學送給另一位同學一朵黃花。她抬頭看著他，露出了微笑。',
+    '為你的花圃選一種花。', '花種下去了，給它澆點水吧。', '你的花開了。', '幫花澆水', '向日葵', '雛菊', '鬱金香', '薰衣草',
+    '花園環境音', '播放環境音', '暫停環境音', '音景', '音量', '花園微風', '鞦韆旁的靜謐', '無法播放環境音，請再按一次播放。', '遊戲的音效設定已關閉環境音。',
+    '學生在校園花園裡散步，園中有碎石小徑、花圃和繩索鞦韆。', '架高的花圃裡有深色泥土，旁邊放著澆水壺和小鏟子。', '花圃旁的樹上掛著繩索鞦韆。', '一位捲髮同學送給戴圓眼鏡的同學一朵黃花。',
+  ],
+  ja: [
+    '花に囲まれて、ひと休みしよう。', '庭園でできること', '花の小道', '花を植える', 'ブランコ', '花を贈る場面を見る', '庭園に戻る',
+    '花を眺めながら遠回りする。通りすがりの先生が手を振ってくれる。', 'ブランコに腰を下ろし、ゆっくり息をつく。', '木陰で男子生徒が同級生に黄色い花を差し出す。彼女は顔を上げてほほえむ。',
+    '花壇に植える花を選ぼう。', '花を植えた。少し水をあげよう。', '花が咲いた。', '花に水をあげる', 'ヒマワリ', 'デイジー', 'チューリップ', 'ラベンダー',
+    '庭園の環境音', '環境音を再生', '環境音を一時停止', '音の種類', '音量', '庭園のそよ風', '静かなブランコ', '環境音を再生できませんでした。もう一度再生を押してください。', 'ゲームの音声設定で環境音がオフになっています。',
+    '砂利道や花壇、ロープのブランコがある学校の庭園を生徒たちが歩いている。', '黒い土の入った花壇のそばに、じょうろと移植ごてが置いてある。', '花壇のそばの木に、ロープのブランコが掛かっている。', '巻き毛の生徒が、丸眼鏡の同級生に黄色い花を差し出している。',
+  ],
+  ko: [
+    '꽃 사이에서 잠깐 쉬어 가요.', '정원 활동', '꽃길 산책', '꽃 심기', '그네', '꽃을 건네는 장면 보기', '정원으로 돌아가기',
+    '꽃을 구경하며 한 바퀴 돌아가요. 지나가던 선생님이 손을 흔들어요.', '그네에 앉아 천천히 숨을 고릅니다.', '나무 그늘에서 한 학생이 같은 반 친구에게 노란 꽃을 건넵니다. 친구는 고개를 들어 미소 지어요.',
+    '화단에 심을 꽃을 골라요.', '꽃을 심었어요. 물을 조금 주세요.', '꽃이 피었어요.', '꽃에 물 주기', '해바라기', '데이지', '튤립', '라벤더',
+    '정원 환경음', '환경음 재생', '환경음 일시 정지', '소리 선택', '음량', '정원의 산들바람', '고요한 그네', '환경음을 재생하지 못했어요. 재생을 다시 눌러 주세요.', '게임 오디오 설정에서 환경음이 꺼져 있어요.',
+    '자갈길과 화단, 줄 그네가 있는 학교 정원을 학생들이 걷고 있어요.', '검은 흙이 담긴 화단 옆에 물뿌리개와 모종삽이 있어요.', '화단 위로 뻗은 나뭇가지에 줄 그네가 달려 있어요.', '곱슬머리 학생이 둥근 안경을 쓴 친구에게 노란 꽃을 건네요.',
+  ],
+  ar: [
+    'خذ استراحة بين الأزهار.', 'أنشطة الحديقة', 'ممشى الأزهار', 'ازرع زهرة', 'الأرجوحة', 'شاهد مشهد إهداء الزهرة', 'العودة إلى الحديقة',
+    'تسلك الطريق الأطول بين الأزهار، ويلوح لك أحد المعلمين وأنت تمرّ.', 'تجلس على الأرجوحة وتأخذ نفسًا هادئًا.', 'تحت الأشجار، يهدي طالب زهرة صفراء لزميلته. ترفع نظرها إليه وتبتسم.',
+    'اختر زهرة لتزرعها في الحوض.', 'زرعت زهرتك. اسقها بقليل من الماء.', 'أزهرت نبتتك.', 'اسقِ الزهرة', 'دوّار الشمس', 'الأقحوان', 'التوليب', 'الخزامى',
+    'أصوات الحديقة', 'تشغيل أصوات الحديقة', 'إيقاف أصوات الحديقة مؤقتًا', 'المشهد الصوتي', 'مستوى الصوت', 'نسيم الحديقة', 'أرجوحة هادئة', 'تعذّر تشغيل الصوت. اضغط زر التشغيل مرة أخرى.', 'الأصوات المحيطة متوقفة في إعدادات اللعبة.',
+    'يتجول طلاب في حديقة المدرسة التي تضم ممشى من الحصى وحوض زهور وأرجوحة بحبلين.', 'حوض مرتفع فيه تربة داكنة، وإلى جانبه مرشّة ماء ومجرفة صغيرة.', 'أرجوحة بحبلين تتدلّى من شجرة فوق أحواض الأزهار.', 'طالب بشعر مجعّد يقدّم زهرة صفراء لزميلة ترتدي نظارة مستديرة.',
+  ],
+  hi: [
+    'फूलों के बीच थोड़ी देर आराम करो।', 'बगीचे की गतिविधियाँ', 'फूलों वाली पगडंडी', 'फूल लगाओ', 'झूला', 'फूल देने का दृश्य देखो', 'बगीचे में लौटो',
+    'तुम फूलों के बीच घूमकर लंबे रास्ते से जाते हो। गुज़रते हुए एक शिक्षक तुम्हें देखकर हाथ हिलाते हैं।', 'तुम झूले पर बैठकर धीरे से साँस लेते हो।', 'पेड़ों के नीचे एक छात्र अपनी सहपाठी को पीला फूल देता है। वह उसकी ओर देखकर मुस्कुराती है।',
+    'क्यारी के लिए एक फूल चुनो।', 'तुमने फूल लगा दिया। अब उसे थोड़ा पानी दो।', 'तुम्हारा फूल खिल गया है।', 'फूल को पानी दो', 'सूरजमुखी', 'डेज़ी', 'ट्यूलिप', 'लैवेंडर',
+    'बगीचे की परिवेश ध्वनि', 'ध्वनि चलाओ', 'ध्वनि रोकें', 'ध्वनि का प्रकार', 'आवाज़', 'बगीचे की हवा', 'झूले के पास की शांति', 'ध्वनि नहीं चल सकी। फिर से चलाने का बटन दबाओ।', 'गेम की ध्वनि सेटिंग में परिवेश ध्वनि बंद है।',
+    'स्कूल के बगीचे में छात्र टहल रहे हैं। वहाँ कंकरीली पगडंडी, फूलों की क्यारी और रस्सी का झूला है।', 'गहरी मिट्टी वाली उठी हुई क्यारी के पास पानी देने की केतली और एक छोटी खुरपी है।', 'फूलों की क्यारियों के ऊपर पेड़ से रस्सी का झूला लटका है।', 'घुँघराले बालों वाला छात्र गोल चश्मा पहने अपनी सहपाठी को पीला फूल दे रहा है।',
+  ],
+  fr: [
+    'Fais une pause parmi les fleurs.', 'Activités du jardin', 'Sentier fleuri', 'Planter des fleurs', 'Balançoire', 'Voir la scène de la fleur', 'Retour au jardin',
+    'Tu fais un détour par le sentier fleuri. Un professeur te salue au passage.', 'Tu t’assieds sur la balançoire et respires un peu.', 'Sous les arbres, un élève offre une fleur jaune à sa camarade. Elle lève les yeux vers lui et sourit.',
+    'Choisis une fleur pour ta parcelle.', 'Ta fleur est plantée. Donne-lui un peu d’eau.', 'Ta fleur a éclos.', 'Arroser la fleur', 'Tournesol', 'Marguerite', 'Tulipe', 'Lavande',
+    'Ambiance du jardin', 'Écouter l’ambiance', 'Mettre le son en pause', 'Ambiance sonore', 'Volume', 'Brise du jardin', 'Balançoire paisible', 'Le son n’a pas démarré. Appuie de nouveau sur le bouton de lecture.', 'Le son d’ambiance est coupé dans les réglages du jeu.',
+    'Des élèves se promènent dans le jardin de l’école avec son sentier de gravier, son parterre de fleurs et sa balançoire.', 'Un bac de terre sombre avec un arrosoir et un transplantoir à côté.', 'Une balançoire à cordes pend à un arbre au-dessus des parterres.', 'Un élève aux cheveux bouclés offre une fleur jaune à une camarade aux lunettes rondes.',
+  ],
+  de: [
+    'Mach eine Pause zwischen den Blumen.', 'Aktivitäten im Garten', 'Blumenpfad', 'Blumen pflanzen', 'Schaukel', 'Die Szene mit der Blume ansehen', 'Zurück in den Garten',
+    'Du nimmst den längeren Weg an den Blumen vorbei. Eine Lehrkraft winkt dir im Vorbeigehen zu.', 'Du setzt dich auf die Schaukel und atmest ruhig durch.', 'Unter den Bäumen reicht ein Schüler seiner Mitschülerin eine gelbe Blume. Sie schaut zu ihm auf und lächelt.',
+    'Wähle eine Blume für dein Beet aus.', 'Deine Blume ist eingepflanzt. Gib ihr ein bisschen Wasser.', 'Deine Blume blüht.', 'Die Blume gießen', 'Sonnenblume', 'Gänseblümchen', 'Tulpe', 'Lavendel',
+    'Gartengeräusche', 'Gartengeräusche abspielen', 'Gartengeräusche pausieren', 'Klangkulisse', 'Lautstärke', 'Gartenbrise', 'Ruhe an der Schaukel', 'Der Ton konnte nicht gestartet werden. Drücke erneut auf Wiedergabe.', 'Die Umgebungsgeräusche sind in den Spieleinstellungen ausgeschaltet.',
+    'Schülerinnen und Schüler spazieren durch den Schulgarten mit Kiesweg, Blumenbeet und Seilschaukel.', 'Ein Hochbeet mit dunkler Erde. Daneben stehen eine Gießkanne und eine Pflanzkelle.', 'Eine Seilschaukel hängt über den Beeten an einem Baum.', 'Ein Schüler mit Locken reicht einer Mitschülerin mit runder Brille eine gelbe Blume.',
+  ],
+  es: [
+    'Tómate un descanso entre las flores.', 'Actividades del jardín', 'Sendero de flores', 'Plantar flores', 'Columpio', 'Ver la escena de la flor', 'Volver al jardín',
+    'Tomas el camino largo entre las flores. Un profesor te saluda con la mano al pasar.', 'Te sientas en el columpio y respiras con calma.', 'Bajo los árboles, un estudiante le ofrece una flor amarilla a su compañera. Ella levanta la vista y le sonríe.',
+    'Elige una flor para tu rincón del jardín.', 'Ya plantaste la flor. Riégala un poco.', 'Tu flor ha florecido.', 'Regar la flor', 'Girasol', 'Margarita', 'Tulipán', 'Lavanda',
+    'Ambiente del jardín', 'Reproducir el ambiente', 'Pausar el ambiente', 'Paisaje sonoro', 'Volumen', 'Brisa del jardín', 'Calma en el columpio', 'No se pudo reproducir el sonido. Pulsa el botón de reproducción de nuevo.', 'El sonido ambiental está desactivado en los ajustes del juego.',
+    'Varios estudiantes pasean por el jardín escolar, que tiene un sendero de grava, un parterre y un columpio de cuerda.', 'Un bancal con tierra oscura, una regadera y una pala de mano.', 'Un columpio de cuerda cuelga de un árbol sobre los parterres.', 'Un estudiante de pelo rizado le ofrece una flor amarilla a una compañera con gafas redondas.',
+  ],
+  'pt-BR': [
+    'Faça uma pausa entre as flores.', 'Atividades do jardim', 'Trilha florida', 'Plantar flores', 'Balanço', 'Ver a cena da flor', 'Voltar ao jardim',
+    'Você faz o caminho mais longo entre as flores. Um professor acena quando você passa.', 'Você se senta no balanço e respira com calma.', 'Debaixo das árvores, um estudante oferece uma flor amarela à colega. Ela olha para ele e sorri.',
+    'Escolha uma flor para seu canteiro.', 'Você plantou uma flor. Regue com um pouco de água.', 'Sua flor desabrochou.', 'Regar a flor', 'Girassol', 'Margarida', 'Tulipa', 'Lavanda',
+    'Sons do jardim', 'Reproduzir sons do jardim', 'Pausar sons do jardim', 'Paisagem sonora', 'Nível de som', 'Brisa do jardim', 'Sossego no balanço', 'O som não pôde ser reproduzido. Aperte o botão de reprodução novamente.', 'O som ambiente está desativado nas configurações do jogo.',
+    'Estudantes passeiam pelo jardim da escola, com caminho de cascalho, canteiro de flores e balanço de corda.', 'Um canteiro elevado com terra escura, um regador e uma pá de mão.', 'Um balanço de corda pende de uma árvore sobre os canteiros.', 'Um estudante de cabelo cacheado oferece uma flor amarela a uma colega de óculos redondos.',
+  ],
+});

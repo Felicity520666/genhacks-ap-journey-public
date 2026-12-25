@@ -1,0 +1,49 @@
+{
+  "packId": "genhacks-ap-journey-friendship-expressions-v004",
+  "extends": "genhacks-ap-journey-character-expansion-v003",
+  "styleVersion": "modern-luminous-vn-1.1",
+  "defaultLocale": "en",
+  "characterAdditions": {
+    "childF02": {
+      "face-left": {
+        "confused": "/assets/characters/child/f02/char_child_f02_face-left_confused_v004.webp",
+        "happy-speaking": "/assets/characters/child/f02/char_child_f02_face-left_happy-speaking_v004.webp"
+      }
+    },
+    "childM02": {
+      "face-left": {
+        "confused": "/assets/characters/child/m02/char_child_m02_face-left_confused_v004.webp",
+        "happy-speaking": "/assets/characters/child/m02/char_child_m02_face-left_happy-speaking_v004.webp"
+      }
+    },
+    "friendMina01": {
+      "displayNameKey": "characters.friendMina.name",
+      "role": "childhood-classmate-and-possible-ally",
+      "identityLocks": [
+        "light warm-beige skin",
+        "straight black chin-length bob",
+        "lavender side clip",
+        "dark-brown eyes",
+        "plum hoodie",
+        "teal culottes",
+        "mint pencil case",
+        "woven friendship bracelet"
+      ],
+      "face-right": {
+        "friendly-speaking": "/assets/characters/npc/char_friend_mina_01_face-right_friendly-speaking_v004.webp",
+        "supportive-listening": "/assets/characters/npc/char_friend_mina_01_face-right_supportive-listening_v004.webp"
+      }
+    }
+  },
+  "relationshipEvent": {
+    "id": "childhood.classroom.minaCompareStrategies",
+    "npcId": "friendMina01",
+    "relationshipKey": "relationships.friendMina",
+    "stage": {
+      "friendMina01": "left",
+      "player": "right"
+    }
+  },
+  "stageRule": "left slot uses face-right; right slot uses face-left; never mirror character images",
+  "localizationRule": "All dialogue, names, labels, relationship descriptions, and mathematics remain localized HTML text."
+}

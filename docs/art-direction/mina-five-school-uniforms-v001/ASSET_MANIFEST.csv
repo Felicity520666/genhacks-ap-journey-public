@@ -1,0 +1,6 @@
+stable_school_id,identity_policy,age_stage,pose_key,master_file,suggested_runtime_file,palette
+qinghe,"preserve repository's existing Mina stable ID",teen,uniform-listening,masters/npc_mina_teen_uniform_qinghe_face-right_listening_v001.png,char_npc_mina_teen_uniform_qinghe_face-right_listening_v001.webp,"deep navy; forest green; white"
+maplewood,"preserve repository's existing Mina stable ID",teen,uniform-listening,masters/npc_mina_teen_uniform_maplewood_face-right_listening_v001.png,char_npc_mina_teen_uniform_maplewood_face-right_listening_v001.webp,"deep burgundy; charcoal; white"
+dawnbridge,"preserve repository's existing Mina stable ID",teen,uniform-listening,masters/npc_mina_teen_uniform_dawnbridge_face-right_listening_v001.png,char_npc_mina_teen_uniform_dawnbridge_face-right_listening_v001.webp,"charcoal; muted mustard gold; grey plaid"
+asterwave,"preserve repository's existing Mina stable ID",teen,uniform-listening,masters/npc_mina_teen_uniform_asterwave_face-right_listening_v001.png,char_npc_mina_teen_uniform_asterwave_face-right_listening_v001.webp,"deep navy; pale blue; silver grey"
+meridian,"preserve repository's existing Mina stable ID",teen,uniform-listening,masters/npc_mina_teen_uniform_meridian_face-right_listening_v001.png,char_npc_mina_teen_uniform_meridian_face-right_listening_v001.webp,"deep charcoal; muted purple; lavender"

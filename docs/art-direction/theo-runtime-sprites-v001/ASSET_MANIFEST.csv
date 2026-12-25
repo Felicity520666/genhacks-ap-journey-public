@@ -1,0 +1,4 @@
+character_id,pose_key,master_filename,runtime_filename
+theo-laurent,greeting,npc_theo_laurent_casual_greeting_v001.png,char_npc_theo_laurent_casual_face-left_greeting_v001.webp
+theo-laurent,camera,npc_theo_laurent_casual_camera_v001.png,char_npc_theo_laurent_casual_face-left_camera_v001.webp
+theo-laurent,celebrate,npc_theo_laurent_casual_celebrate_v001.png,char_npc_theo_laurent_casual_face-left_celebrate_v001.webp

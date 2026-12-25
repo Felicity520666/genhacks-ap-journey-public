@@ -1,0 +1,5 @@
+stable_appearance_id,variant,pose,facing,master_file,runtime_file,outfit_summary
+childF01,prom-classic,listening,right,masters/char_teen_f01_prom_classic_face-right_listening_v001.png,runtime_candidates/char_teen_f01_prom_classic_face-right_listening_v001.webp,"Dusty lavender-blue tea-length dress; midnight-navy waist ribbon; navy flats"
+childF02,prom-classic,listening,right,masters/char_teen_f02_prom_classic_face-right_listening_v001.png,runtime_candidates/char_teen_f02_prom_classic_face-right_listening_v001.webp,"Muted marigold tea-length dress; deep-emerald waist ribbon; green flats"
+childM01,prom-classic,listening,right,masters/char_teen_m01_prom_classic_face-right_listening_v001.png,runtime_candidates/char_teen_m01_prom_classic_face-right_listening_v001.webp,"Forest-green waistcoat; cream shirt; muted-gold tie; navy trousers"
+childM02,prom-classic,listening,left,masters/char_teen_m02_prom_classic_face-left_listening_v001.png,runtime_candidates/char_teen_m02_prom_classic_face-left_listening_v001.webp,"Rust waistcoat; pale-blue shirt; navy tie and trousers"

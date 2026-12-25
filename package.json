@@ -1,0 +1,29 @@
+{
+  "name": "genhacks-ap-journey",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:league": "node server/league-server.mjs",
+    "start": "node server/league-server.mjs",
+    "test:league": "node --test server/league/league.test.mjs",
+    "test:guardian-rendering": "node scripts/test-guardian-rendering.mjs",
+    "build": "tsc && vite build",
+    "check:i18n": "node scripts/check-i18n.mjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6"
+  },
+  "dependencies": {
+    "katex": "^0.19.1",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.18.5",
+    "rehype-katex": "^7.0.1",
+    "remark-math": "^6.0.0"
+  }
+}
